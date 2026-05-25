@@ -1,0 +1,101 @@
+query_id,query_text,ground_truth_eids,cardinality
+Q001,What did Debbie say Katie wanted for Christmas?,EN001,1
+Q002,What was the big secret Debbie mentioned about the kids' Christmas presents?,EN001,1
+Q003,What can PG&E require from an ESP under Rule 22 when billing separately?,EN002,1
+Q004,What kind of security could PG&E ask EES to provide under Rule 22?,EN002,1
+Q005,How long does Jeff say Enron's WPTF membership lasts?,EN003,1
+Q006,Who did Jeff say should take over from Sue as the WPTF contact?,EN003,1
+Q007,What did Jeremy Blachman say about whether Enron is selling its California power contracts?,EN004,1
+Q008,Which company is Enron talking to about taking on the SoCal gas clients?,EN004,1
+Q009,What were the two main issues covered in the California Update from September 4?,EN005,1
+Q010,What was the Assembly Speaker's view on the Edison deal?,EN005,1
+Q011,Why did the Haas School have to be evacuated on October 17?,EN006,1
+Q012,Who did Dean Tyson meet for lunch in San Francisco on October 17?,EN006,1
+Q013,What job is Carol applying for at the US Chamber of Commerce?,EN007,1
+Q014,What did Carol ask Linda Robertson about the Chamber of Commerce?,EN007,1
+Q015,What did V. John White ask Jeff about the Loretta Lynch letter?,EN008,1
+Q016,Who did Jeff suggest should be contacted about the DWR revenue hearings?,EN008,1
+Q017,How many people had confirmed for golf at the CESG retreat?,EN009,1
+Q018,What did Delaney Hunter need people to do right away about the CESG retreat?,EN009,1
+Q019,Where was the Siebel Systems talk happening and what time did it start?,EN010,1
+Q020,What was Dan Ford's educational background according to the talk invite?,EN010,1
+Q021,What three things did CMTA propose at Governor Davis's Economic Summit?,EN011,1
+Q022,What did Governor Davis do about SB 1197 and why did CMTA back that decision?,EN011,1
+Q023,What documents were attached to the Spring 2002 MBA registration email?,EN012,1
+Q024,Where could students find the Spring 2002 registration materials online?,EN012,1
+Q025,What did V. John White say about the LA Times and the letter to the board?,EN013,1
+Q026,What was V. John White planning to do in San Diego on September 21?,EN013,1
+Q027,What did JBennett say the prehearing conference statements were limited to?,EN014,1
+Q028,What did Jim Steffes say about who should approve Mike Day's legal work?,EN015,1
+Q029,What did Jeff say New West Energy had agreed to about Edison's undercollection?,EN016,1
+Q030,What did New West's PHC statement say about who should cover the undercollections?,EN016,1
+Q031,What did Scott Laughlin ask Jeff about in his email?,EN017,1
+Q032,When was the AReM planning meeting and where was it being held?,EN018,1
+Q033,Who did Susan Mara want to send to the AReM meeting on Enron's behalf?,EN018,1
+Q034,What was DWR's position on the July 1 suspension date in its CPUC comments?,EN019,1
+Q035,What did DWR say should happen if the Commission didn't set a July 1 retroactive date?,EN019,1
+Q036,When was the deadline to comment on the utilities' DA suspension proposal?,EN020,1
+Q037,What agreement was Edison advice letter 1586-E trying to put into effect?,EN021,1
+Q038,When were comments on Edison advice letter 1586-E due after the deadline was pushed back?,EN021,1
+Q039,What was the SVMG Energy Committee meeting on September 5 about?,EN022,1
+Q040,What did Catherine McKalip-Thompson want Jeff to help with for the stakeholder survey?,EN023,1
+Q041,Which customer groups did Steffes focus on in the California Strategy email?,EN024,1
+Q042,What did Steffes say Sue Mara was working on regarding the CPUC retroactive order?,EN024,1
+Q043,What did CSFB conclude about whether an SCE bankruptcy would hurt the IPPs?,EN025,1
+Q044,What phone number did Tom Briggs give out for Jeff Dasovich?,EN026,1
+Q045,What was Dan Skopec looking into when he emailed Tom Briggs?,EN026,1
+Q046,Who did Jeremy Blachman want on the call about challenging the DA suspension?,EN027,1
+Q047,What bill was Traffic School To Go trying to get passed?,EN028,1
+Q048,What was the deadline to file the Request for Rehearing with the CPUC?,EN029,1
+Q049,What legal arguments were being made in the Request for Rehearing?,EN029,1
+Q050,What did Colleen Silva work on for Neiman Marcus and who handled the back cover?,EN030,1
+Q051,What were the CPUC hearings in the Assigned Commissioner's Ruling going to be about?,EN031,1
+Q052,What did Mike Smith ask Jeff to do?,EN032,1
+Q053,What did Jim Steffes say about Glenn Thomas and his role at the Pennsylvania PUC?,EN033,1
+Q054,What were the three key messages in Steffes's September 5 California Strategy email?,EN034,1
+Q055,What did the Business World article argue was really behind California's energy crisis?,EN035,1
+Q056,What did Mike Jines from Reliant think about the SCE and CPUC situation?,EN036,1
+Q057,What question did Lisa Mellencamp raise about the CTC claim after the rate case settlement?,EN036,1
+Q058,What did Jim Steffes ask Jeff about in the Colorado golf email?,EN037,1
+Q059,How much was Edison allowed to spend on hedging fuel costs under the PUC deal?,EN038,1
+Q060,What was the core idea behind Enron's dual auction approach to QF contract restructuring?,EN039,1
+Q061,When was the First Annual Corporate Sponsors Reception at Haas School?,EN040,1
+Q062,What RTO event was Jim Steffes involved in on Tuesday September 11?,EN041,1
+Q063,What was Enron planning to file about ARTO and MISO on September 14?,EN041,1
+Q064,What did Barry Tycholiz say he needed to talk to Jeff about on Monday?,EN042,1
+Q065,What did John Redding ask Jeff about the eight billion dollar number?,EN043,1
+Q066,What did John Redding say the SV Manufacturing Group was planning to do?,EN043,1
+Q067,When was the deadline to submit comments on the Wood Ruling?,EN044,1
+Q068,What was Commissioner Wood asking parties to weigh in on about the July 1 suspension?,EN044,1
+Q069,What did Jim Steffes say about whether to share contract details with the CPUC?,EN045,1
+Q070,Who had Steffes spoken to about the CPUC's direct access questions?,EN045,1
+Q071,What does Rule 22 say about ESP creditworthiness and how was Enron pushing back on the CPUC retroactive order?,EN002;EN024,2
+Q072,When did Jeff say the WPTF membership ends and what did Steffes want to do about California legal support?,EN003;EN015,2
+Q073,What was Blachman's view on the California power contracts and what did he say about fighting the DA suspension?,EN004;EN027,2
+Q074,How did the September 4 California Update on the Edison MOU connect to Steffes's follow-up strategy email?,EN005;EN034,2
+Q075,What happened at Haas on October 17 and what was Delaney Hunter chasing people about around the same time?,EN006;EN009,2
+Q076,What was the SVMG Energy Committee meeting about and how did it relate to the later infrastructure update?,EN022;EN046,2
+Q077,What did the Spring 2002 MBA registration email cover and how did the Siebel talk fit in that same period?,EN012;EN010,2
+Q078,What did JBennett say about the prehearing conference and what had Jeff reported about New West Energy's position?,EN014;EN016,2
+Q079,What was on the AReM planning meeting agenda and what did the CPUC one-pager say about next steps?,EN018;EN029,2
+Q080,What did DWR argue in its CPUC comments and what were the utilities proposing for implementing the DA suspension?,EN019;EN020,2
+Q081,What did Dan Douglass say about the Edison advice letter and what was Steffes's view on sharing information with the CPUC?,EN021;EN045,2
+Q082,What did CSFB conclude about an SCE bankruptcy and what did Lisa Mellencamp hear from the Reliant contact?,EN025;EN036,2
+Q083,What did Tom Briggs tell the House staffer about Jeff and what was Blachman saying about challenging the suspension?,EN026;EN027,2
+Q084,What was the Business World article's argument and what action items did Steffes set out in his September 5 email?,EN035;EN034,2
+Q085,What did the CPUC Assigned Commissioner's Ruling set up and what was the Wood Ruling asking people to respond to?,EN031;EN044,2
+Q086,What did Barry Tycholiz say about the DWR meeting and what did Jeff say about the Edison PUC bailout?,EN042;EN038,2
+Q087,What did John Redding say about the business coalition letter and what was Commissioner Wood asking about suspension dates?,EN043;EN044,2
+Q088,What did the PG&E advice letter cover and what was the SVMG electrical infrastructure update about?,EN049;EN046,2
+Q089,What did the DWR payment email say about February 2001 and what had Comnes forwarded about the CPUC hearing?,EN050;EN031,2
+Q090,What did Shelanski say about cancelling class and what did the EBS call email say about that week?,EN047;EN048,2
+Q091,What did Steffes say about Boeing in the California Strategy email and what were Blachman and the CPUC one-pager saying about the DA challenge?,EN024;EN027;EN029,3
+Q092,What did the CPUC one-pager say about suspending direct access what was the Wood Ruling asking about and what did Steffes say about sharing contract info?,EN029;EN044;EN045,3
+Q093,What was DWR's position on July 1 what were the utilities proposing for the suspension and what legal grounds was the rehearing based on?,EN019;EN020;EN029,3
+Q094,What had Jeff said about New West Energy what did JBennett say the PHC covered and what was the Wood Ruling asking people to comment on?,EN016;EN014;EN044,3
+Q095,What did the September 4 California Update say about the Edison MOU what key messages did Steffes set out and what was Blachman saying about fighting the DA suspension?,EN005;EN034;EN027,3
+Q096,What did Jeff say about Enron's WPTF membership and what did Steffes want to do about California legal support?,EN003;EN015,2
+Q097,What was the CMTA Legislative Weekly saying about the economic summit and what did the California Strategy email say about trade associations?,EN011;EN024,2
+Q098,What did Colleen Silva say about the Neiman Marcus catalog and what did Scott Laughlin ask about?,EN030;EN017,2
+Q099,What did Mike Etringer say about the dual auction idea and what was Steffes asking about the Colorado golf trip?,EN039;EN037,2
+Q100,What did the DWR payment email say about February 2001 and what did the EBS call email say about the Monday schedule?,EN050;EN048,2

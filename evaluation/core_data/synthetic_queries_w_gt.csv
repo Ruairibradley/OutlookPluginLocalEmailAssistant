@@ -1,0 +1,101 @@
+query_id,query_text,ground_truth_eids,cardinality
+Q001,What time must coursework be submitted by on Canvas?,E001,1
+Q002,How are late submission penalties calculated at Sussex?,E002,1
+Q003,What must I do before the deadline to request an assessment extension?,E003,1
+Q004,What types of issues qualify as mitigating circumstances?,E004,1
+Q005,Where must final year project reports be submitted electronically?,E005,1
+Q006,How many working days after submission is feedback normally released?,E006,1
+Q007,Who is responsible for the final submission in a group assessment?,E007,1
+Q008,Where should I check if my timetable has changed this week?,E008,1
+Q009,Is attendance monitored across taught sessions at Sussex?,E009,1
+Q010,What are final year students expected to arrange regarding dissertation supervision?,E010,1
+Q011,Where are marking criteria for coursework assessments published?,E011,1
+Q012,Where has the provisional exam timetable been published?,E012,1
+Q013,Are students expected to attend exams in person?,E013,1
+Q014,When will reassessment and resit information be published?,E014,1
+Q015,What has the programme handbook been updated to clarify?,E015,1
+Q016,What does the word count limit include and exclude?,E016,1
+Q017,What must all assessed work comply with regarding academic integrity?,E017,1
+Q018,Where are full assessment regulations published?,E018,1
+Q019,When is Canvas scheduled to be unavailable for maintenance?,E019,1
+Q020,What should students do with coursework ahead of planned Canvas downtime?,E020,1
+Q021,What should I try first if Canvas will not load after maintenance?,E021,1
+Q022,Do student email accounts have a storage limit?,E022,1
+Q023,Where have Wi-Fi connectivity problems been reported?,E023,1
+Q024,How can I reset my Sussex university password?,E024,1
+Q025,Do some exams require university-managed computers?,E025,1
+Q026,Where is guidance for online exams available?,E026,1
+Q027,When might students need VPN access to university resources?,E027,1
+Q028,Are lecture recordings automatically available for all sessions?,E028,1
+Q029,What do Turnitin similarity reports highlight?,E029,1
+Q030,Are extended IT support hours available during the assessment period?,E030,1
+Q031,What caused the recent Sussex Direct outage?,E031,1
+Q032,Is specialist software for modules available on campus computers?,E032,1
+Q033,When might printing services be unavailable?,E033,1
+Q034,Were security updates applied to university systems recently?,E034,1
+Q035,What should students do if technical issues prevent online exam submission?,E035,1
+Q036,What wellbeing support is available to Sussex students?,E036,1
+Q037,How often are students encouraged to meet their academic advisor?,E037,1
+Q038,What should final year students ensure regarding graduation requirements?,E038,1
+Q039,Will the Library have extended opening hours during the assessment period?,E039,1
+Q040,What services does the Careers and Employability Centre offer?,E040,1
+Q041,Where can students find student finance guidance?,E041,1
+Q042,What should students living in university accommodation review?,E042,1
+Q043,What personal safety guidance applies on campus after dark?,E043,1
+Q044,What should I do if I lose my ID card?,E044,1
+Q045,Where can students find information about graduation ceremonies?,E045,1
+Q046,What is the annual student experience survey and who is invited?,E046,1
+Q047,What types of events are taking place across campus this month?,E047,1
+Q048,When will fire alarm testing take place on campus?,E048,1
+Q049,By when must parking permits be renewed?,E049,1
+Q050,What tasks should students complete before the end of term?,E050,1
+Q051,What evidence is needed to support an extension request?,E003,1
+Q052,What can approved mitigating circumstances allow in terms of reassessment?,E004,1
+Q053,Where are FYP submission deadlines listed?,E005,1
+Q054,Where can I view feedback on my submitted coursework?,E006,1
+Q055,Can peer assessment be used to adjust individual marks in group work?,E007,1
+Q056,What might happen if my attendance is persistently low?,E009,1
+Q057,Where can I find guidance on dissertation supervision frequency?,E010,1
+Q058,What should I do if I identify an exam timetable clash?,E012,1
+Q059,What identification checks are carried out at exam venues?,E013,1
+Q060,What determines a student's eligibility for reassessment?,E014,1
+Q061,Where can I find the updated programme handbook?,E015,1
+Q062,What happens if a submission exceeds the word count limit?,E016,1
+Q063,What tool does Sussex use to support academic misconduct checks?,E017,1
+Q064,Does an email summary replace the official assessment regulations?,E018,1
+Q065,What are students advised not to do during Canvas maintenance?,E019,1
+Q066,Who should I contact if Canvas problems persist after maintenance?,E021,1
+Q067,What should students delete to reduce email storage usage?,E022,1
+Q068,Who is investigating the Library Wi-Fi issues?,E023,1
+Q069,What is the key rule about sharing university passwords?,E024,1
+Q070,How can students book a wellbeing support appointment?,E036,1
+Q071,If I miss a deadline without an approved extension how are penalties applied and what should I do?,E001;E002,2
+Q072,What is the difference between requesting an extension and submitting mitigating circumstances?,E003;E004,2
+Q073,How should I prepare for a submission deadline that falls close to scheduled Canvas maintenance?,E001;E019,2
+Q074,If Canvas is still unavailable after maintenance ends what steps should I follow?,E021;E001,2
+Q075,How do academic integrity rules and Turnitin similarity reports relate to each other?,E017;E029,2
+Q076,Where do I find marking criteria and how should I use them before submitting coursework?,E011;E001,2
+Q077,How do word count regulations interact with the broader assessment regulations at Sussex?,E016;E018,2
+Q078,What should I do if technical problems affect an online exam and where is the official guidance?,E026;E035,2
+Q079,How are timetable changes and attendance monitoring connected?,E008;E009,2
+Q080,If Canvas is down during maintenance what is the best approach to ensure I can still submit?,E019;E020,2
+Q081,Can I submit a late penalty appeal after the deadline using an extension request?,E002;E003,2
+Q082,Where should I look for resit eligibility information after results are released?,E014;E018,2
+Q083,If I have an exam timetable clash what steps should I take and who should I contact?,E012;E013,2
+Q084,How does the feedback release schedule relate to coursework submission on Canvas?,E006;E001,2
+Q085,If Wi-Fi issues in the Library prevent Canvas access what should I do?,E023;E021,2
+Q086,If my password stops working how could that affect access to Canvas and Sussex Direct?,E024;E031,2
+Q087,During the assessment period if IT systems are unreliable where should I go for help?,E030;E031,2
+Q088,How does the programme handbook relate to the official assessment regulations?,E015;E018,2
+Q089,If wellbeing issues are affecting my assessments what routes are available to me?,E036;E004,2
+Q090,How does feedback timing relate to marking criteria when preparing and reviewing coursework?,E006;E011,2
+Q091,If I need off-campus access to university resources during revision what should I use?,E027;E030,2
+Q092,If lecture recordings are not available what is the recommended approach for revision?,E028;E039,2
+Q093,If I am concerned about attendance during the assessment period what are the potential consequences?,E009;E037,2
+Q094,How do graduation eligibility checks relate to graduation ceremony arrangements?,E038;E045,2
+Q095,If I need a careers appointment during exams what service should I use and when is it available?,E040;E030,2
+Q096,What should I do if a system outage affects my assessment submission close to the deadline?,E001;E019;E035,3
+Q097,What should I do if Canvas is unavailable for submission and Sussex Direct is also inaccessible?,E019;E031;E035,3
+Q098,If technical issues prevent submission and assessment regulations and mitigation rules are relevant what applies?,E004;E018;E035,3
+Q099,If I miss a deadline because of a system problem how do late penalties and contingency guidance interact?,E002;E019;E035,3
+Q100,If illness or a wellbeing issue causes me to miss a deadline what processes and routes apply?,E036;E003;E004,3

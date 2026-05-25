@@ -1,0 +1,4 @@
+corpus,n_pairs,agree_count,agree_pct,gwet_ac2,ac2_se,ac2_ci_lower,ac2_ci_upper,p_o,p_e
+synthetic,100,99,99.0,0.9836,0.0,0.984,0.984,0.99,0.3896
+enron,100,98,98.0,0.967,0.0,0.967,0.967,0.98,0.3942
+overall,200,197,98.5,0.9753,0.0,0.975,0.975,0.985,0.3919

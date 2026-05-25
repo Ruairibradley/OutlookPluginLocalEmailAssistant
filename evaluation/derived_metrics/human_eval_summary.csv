@@ -1,0 +1,2 @@
+n_queries,primary_mean_aq,primary_aq0_count,primary_aq1_count,primary_aq2_count,primary_aq0_pct,primary_aq1_pct,primary_aq2_pct,primary_mean_cf,primary_cf_grounded_count,primary_cf_grounded_pct,primary_refusal_count,primary_refusal_rate,interrater_mean_aq,interrater_mean_cf,aq_exact_agree_count,aq_exact_agree_pct,cf_exact_agree_count,cf_exact_agree_pct,aq_ac2,aq_ac2_ci_lower,aq_ac2_ci_upper,cf_ac2,cf_ac2_ci_lower,cf_ac2_ci_upper
+100,1.82,4,10,86,4.0,10.0,86.0,0.96,96,96.0,4,0.04,1.86,0.94,96,96.0,92,92.0,0.9551,0.9118,0.9984,0.9116,0.8526,0.9707

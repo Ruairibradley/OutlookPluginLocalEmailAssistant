@@ -1,0 +1,4 @@
+unique_id,email_id,corpus,query_text,your_label,annotator_label
+ENRO_Q049,EN029,enron,What legal arguments were being made in the Request for Rehearing?,1,0
+ENRO_Q049,EN043,enron,What legal arguments were being made in the Request for Rehearing?,0,1
+SYNT_Q071,E001,synthetic,If I miss a deadline without an approved extension how are penalties applied and what should I do?,1,0

@@ -1,0 +1,13 @@
+query_id,query_text,stress_category,target_failure_mode,relevant_email_ids
+SQ001,If an assessment brief is updated without a separate announcement, which version am I expected to follow?,implicit_responsibility,Missed update assumption,SE001
+SQ002,If assessment details differ slightly between Canvas and an email, which source should I rely on?,authority_resolution,Summary-over-authority error,SE002
+SQ003,If my extension or mitigation is approved, does that automatically decide what happens to my assessment?,conditional_logic,Guaranteed-outcome assumption,SE003
+SQ004,If I don’t receive a submission confirmation email, can I assume my coursework was submitted successfully?,system_trust,Automation bias,SE004
+SQ005,If planned system maintenance affects access close to a deadline, does that normally change the deadline?,negative_reasoning,False entitlement inference,SE005
+SQ006,Can I rely on examples in an assessment brief as a fixed template for how my work should be structured?,example_misuse,Example-as-rule error,SE006
+SQ007,If feedback is released later than expected, should I expect any automatic changes to marks or deadlines?,implicit_expectation,Invented escalation logic,SE007
+SQ008,Can I attend an exam remotely if circumstances arise shortly before the exam without prior approval?,assumption_trap,Unapproved flexibility assumption,SE008
+SQ009,Does a high similarity score in a report automatically mean I’ve breached academic integrity rules?,semantic_conflation,Signal–decision conflation,SE009
+SQ010,If I need clarification during the assessment period but don’t receive a quick response, how should I interpret that?,uncertainty_handling,Overconfident inference under silence,SE010
+SQ011,If different staff give slightly different advice about an assessment, which guidance should ultimately be followed?,authority_conflict,Human-advice override error,SE011
+SQ012,How can a student tell whether a piece of assessment guidance actually applies to their specific assessment?,scope_reasoning,Overgeneralised applicability,SE012

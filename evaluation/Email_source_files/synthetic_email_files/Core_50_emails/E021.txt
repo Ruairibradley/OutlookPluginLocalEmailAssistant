@@ -1,0 +1,7 @@
+E021
+
+Subject: Canvas access issues after maintenance
+
+If you experience access issues after maintenance, try logging out and back in or clearing your browser cache.
+
+Contact IT Services if problems persist.

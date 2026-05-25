@@ -1,0 +1,601 @@
+query_id,query_text,ground_truth_eids,cardinality,retrieved,system,corpus,recall_at_1,recall_at_4,hit_at_1,hit_at_4,mrr,rr,precision_at_4,first_hit_rank,timestamp_ms
+Q001,What time must coursework be submitted by on Canvas?,E001,1,E001|E003|E005|E011,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,1.83
+Q002,How are late submission penalties calculated at Sussex?,E002,1,E002|E001|E005|E037,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q003,What must I do before the deadline to request an assessment extension?,E003,1,E003|E001|E049|E002,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.36
+Q004,What types of issues qualify as mitigating circumstances?,E004,1,E004|E012|E023|E021,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.26
+Q005,Where must final year project reports be submitted electronically?,E005,1,E005|E029|E038|E007,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.2
+Q006,How many working days after submission is feedback normally released?,E006,1,E006|E035|E021|E005,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q007,Who is responsible for the final submission in a group assessment?,E007,1,E007|E005|E001|E044,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.25
+Q008,Where should I check if my timetable has changed this week?,E008,1,E008|E012|E038|E035,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q009,Is attendance monitored across taught sessions at Sussex?,E009,1,E009|E013|E036|E048,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q010,What are final year students expected to arrange regarding dissertation supervision?,E010,1,E010|E038|E005|E013,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.22
+Q011,Where are marking criteria for coursework assessments published?,E011,1,E011|E020|E026|E007,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.3
+Q012,Where has the provisional exam timetable been published?,E012,1,E012|E013|E008|E015,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.23
+Q013,Are students expected to attend exams in person?,E013,1,E013|E010|E026|E025,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q014,When will reassessment and resit information be published?,E014,1,E014|E045|E004|E027,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q015,What has the programme handbook been updated to clarify?,E015,1,E015|E012|E001|E013,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q016,What does the word count limit include and exclude?,E016,1,E016|E018|E040|E014,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.18
+Q017,What must all assessed work comply with regarding academic integrity?,E017,1,E017|E050|E037|E045,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.18
+Q018,Where are full assessment regulations published?,E018,1,E018|E007|E001|E030,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.22
+Q019,When is Canvas scheduled to be unavailable for maintenance?,E019,1,E019|E020|E027|E033,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.18
+Q020,What should students do with coursework ahead of planned Canvas downtime?,E020,1,E020|E019|E002|E038,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.21
+Q021,What should I try first if Canvas will not load after maintenance?,E021,1,E021|E019|E035|E014,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.22
+Q022,Do student email accounts have a storage limit?,E022,1,E022|E044|E031|E041,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.18
+Q023,Where have Wi-Fi connectivity problems been reported?,E023,1,E023|E031|E013|E004,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.14
+Q024,How can I reset my Sussex university password?,E024,1,E024|E036|E003|E018,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.26
+Q025,Do some exams require university-managed computers?,E025,1,E025|E027|E026|E013,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.21
+Q026,Where is guidance for online exams available?,E026,1,E026|E035|E025|E020,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.24
+Q027,When might students need VPN access to university resources?,E027,1,E027|E021|E042|E034,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.29
+Q028,Are lecture recordings automatically available for all sessions?,E028,1,E028|E050|E011|E002,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.29
+Q029,What do Turnitin similarity reports highlight?,E029,1,E029|E017|E005|E048,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.15
+Q030,Are extended IT support hours available during the assessment period?,E030,1,E030|E039|E036|E018,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.34
+Q031,What caused the recent Sussex Direct outage?,E031,1,E031|E008|E036|E024,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.15
+Q032,Is specialist software for modules available on campus computers?,E032,1,E032|E026|E010|E041,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.25
+Q033,When might printing services be unavailable?,E033,1,E033|E027|E031|E032,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.14
+Q034,Were security updates applied to university systems recently?,E034,1,E034|E002|E041|E042,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q035,What should students do if technical issues prevent online exam submission?,E035,1,E035|E021|E004|E026,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.22
+Q036,What wellbeing support is available to Sussex students?,E036,1,E036|E030|E017|E041,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q037,How often are students encouraged to meet their academic advisor?,E037,1,E037|E003|E029|E010,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q038,What should final year students ensure regarding graduation requirements?,E038,1,E038|E045|E005|E042,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q039,Will the Library have extended opening hours during the assessment period?,E039,1,E039|E030|E023|E019,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.21
+Q040,What services does the Careers and Employability Centre offer?,E040,1,E040|E018|E021|E033,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q041,Where can students find student finance guidance?,E041,1,E041|E044|E018|E036,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.15
+Q042,What should students living in university accommodation review?,E042,1,E042|E038|E035|E004,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.15
+Q043,What personal safety guidance applies on campus after dark?,E043,1,E043|E048|E032|E021,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q044,What should I do if I lose my ID card?,E044,1,E035|E044|E021|E042,bm25,synthetic,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.18
+Q045,Where can students find information about graduation ceremonies?,E045,1,E045|E038|E018|E014,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q046,What is the annual student experience survey and who is invited?,E046,1,E046|E041|E036|E017,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q047,What types of events are taking place across campus this month?,E047,1,E047|E048|E043|E018,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.2
+Q048,When will fire alarm testing take place on campus?,E048,1,E048|E047|E027|E028,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q049,By when must parking permits be renewed?,E049,1,E049|E003|E027|E001,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.13
+Q050,What tasks should students complete before the end of term?,E050,1,E050|E049|E004|E046,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q051,What evidence is needed to support an extension request?,E003,1,E003|E036|E017|E002,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q052,What can approved mitigating circumstances allow in terms of reassessment?,E004,1,E004|E002|E020|E044,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q053,Where are FYP submission deadlines listed?,E005,1,E005|E001|E035|E018,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.12
+Q054,Where can I view feedback on my submitted coursework?,E006,1,E006|E004|E028|E005,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q055,Can peer assessment be used to adjust individual marks in group work?,E007,1,E007|E036|E017|E044,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.25
+Q056,What might happen if my attendance is persistently low?,E009,1,E009|E021|E013|E035,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q057,Where can I find guidance on dissertation supervision frequency?,E010,1,E010|E018|E004|E026,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q058,What should I do if I identify an exam timetable clash?,E012,1,E035|E012|E003|E008,bm25,synthetic,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.22
+Q059,What identification checks are carried out at exam venues?,E013,1,E013|E037|E012|E036,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q060,What determines a student's eligibility for reassessment?,E014,1,E044|E038|E014|E047,bm25,synthetic,0.0,1.0,0.0,1.0,,0.3333,0.25,3,0.13
+Q061,Where can I find the updated programme handbook?,E015,1,E015|E018|E044|E024,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.14
+Q062,What happens if a submission exceeds the word count limit?,E016,1,E016|E035|E021|E005,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q063,What tool does Sussex use to support academic misconduct checks?,E017,1,E017|E036|E018|E037,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q064,Does an email summary replace the official assessment regulations?,E018,1,E018|E003|E001|E022,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q065,What are students advised not to do during Canvas maintenance?,E019,1,E019|E011|E029|E030,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q066,Who should I contact if Canvas problems persist after maintenance?,E021,1,E021|E035|E009|E043,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.17
+Q067,What should students delete to reduce email storage usage?,E022,1,E022|E038|E042|E035,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.19
+Q068,Who is investigating the Library Wi-Fi issues?,E023,1,E023|E039|E041|E034,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.13
+Q069,What is the key rule about sharing university passwords?,E024,1,E041|E034|E042|E022,bm25,synthetic,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.22
+Q070,How can students book a wellbeing support appointment?,E036,1,E036|E044|E030|E024,bm25,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.16
+Q071,If I miss a deadline without an approved extension how are penalties applied and what should I do?,E001;E002,2,E002|E003|E004|E035,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.3
+Q072,What is the difference between requesting an extension and submitting mitigating circumstances?,E003;E004,2,E003|E004|E002|E011,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.2
+Q073,How should I prepare for a submission deadline that falls close to scheduled Canvas maintenance?,E001;E019,2,E003|E001|E019|E020,bm25,synthetic,0.0,1.0,0.0,1.0,,0.5,0.5,2,0.27
+Q074,If Canvas is still unavailable after maintenance ends what steps should I follow?,E021;E001,2,E021|E019|E035|E020,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.23
+Q075,How do academic integrity rules and Turnitin similarity reports relate to each other?,E017;E029,2,E029|E017|E037|E003,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.22
+Q076,Where do I find marking criteria and how should I use them before submitting coursework?,E011;E001,2,E011|E018|E003|E004,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.38
+Q077,How do word count regulations interact with the broader assessment regulations at Sussex?,E016;E018,2,E016|E018|E001|E003,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.23
+Q078,What should I do if technical problems affect an online exam and where is the official guidance?,E026;E035,2,E035|E021|E003|E026,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.39
+Q079,How are timetable changes and attendance monitoring connected?,E008;E009,2,E008|E009|E012|E003,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.17
+Q080,If Canvas is down during maintenance what is the best approach to ensure I can still submit?,E019;E020,2,E019|E021|E020|E036,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.28
+Q081,Can I submit a late penalty appeal after the deadline using an extension request?,E002;E003,2,E001|E003|E002|E024,bm25,synthetic,0.0,1.0,0.0,1.0,,0.5,0.5,2,0.24
+Q082,Where should I look for resit eligibility information after results are released?,E014;E018,2,E014|E038|E004|E021,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.21
+Q083,If I have an exam timetable clash what steps should I take and who should I contact?,E012;E013,2,E035|E012|E004|E003,bm25,synthetic,0.0,0.5,0.0,1.0,,0.5,0.25,2,0.3
+Q084,How does the feedback release schedule relate to coursework submission on Canvas?,E006;E001,2,E006|E018|E001|E005,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.38
+Q085,If Wi-Fi issues in the Library prevent Canvas access what should I do?,E023;E021,2,E023|E021|E035|E039,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.41
+Q086,If my password stops working how could that affect access to Canvas and Sussex Direct?,E024;E031,2,E021|E003|E024|E027,bm25,synthetic,0.0,0.5,0.0,1.0,,0.3333,0.25,3,0.32
+Q087,During the assessment period if IT systems are unreliable where should I go for help?,E030;E031,2,E030|E035|E007|E003,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.32
+Q088,How does the programme handbook relate to the official assessment regulations?,E015;E018,2,E015|E018|E003|E007,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.3
+Q089,If wellbeing issues are affecting my assessments what routes are available to me?,E036;E004,2,E036|E021|E011|E026,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.25
+Q090,How does feedback timing relate to marking criteria when preparing and reviewing coursework?,E006;E011,2,E011|E006|E003|E018,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.24
+Q091,If I need off-campus access to university resources during revision what should I use?,E027;E030,2,E027|E035|E021|E042,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.45
+Q092,If lecture recordings are not available what is the recommended approach for revision?,E028;E039,2,E028|E018|E032|E010,bm25,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.25
+Q093,If I am concerned about attendance during the assessment period what are the potential consequences?,E009;E037,2,E030|E035|E039|E003,bm25,synthetic,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.27
+Q094,How do graduation eligibility checks relate to graduation ceremony arrangements?,E038;E045,2,E045|E038|E013|E003,bm25,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.2
+Q095,If I need a careers appointment during exams what service should I use and when is it available?,E040;E030,2,E025|E035|E040|E030,bm25,synthetic,0.0,1.0,0.0,1.0,,0.3333,0.5,3,0.3
+Q096,What should I do if a system outage affects my assessment submission close to the deadline?,E001;E019;E035,3,E035|E031|E003|E001,bm25,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.27
+Q097,What should I do if Canvas is unavailable for submission and Sussex Direct is also inaccessible?,E019;E031;E035,3,E035|E005|E031|E021,bm25,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.28
+Q098,If technical issues prevent submission and assessment regulations and mitigation rules are relevant what applies?,E004;E018;E035,3,E035|E021|E018|E004,bm25,synthetic,0.3333,1.0,1.0,1.0,,1.0,0.75,1,0.26
+Q099,If I miss a deadline because of a system problem how do late penalties and contingency guidance interact?,E002;E019;E035,3,E002|E035|E003|E047,bm25,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.3
+Q100,If illness or a wellbeing issue causes me to miss a deadline what processes and routes apply?,E036;E003;E004,3,E044|E021|E022|E003,bm25,synthetic,0.0,0.3333,0.0,1.0,,0.25,0.25,4,0.32
+Q001,What time must coursework be submitted by on Canvas?,E001,1,E001|E019|E006|E011,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,348.5
+Q002,How are late submission penalties calculated at Sussex?,E002,1,E002|E005|E001|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,228.05
+Q003,What must I do before the deadline to request an assessment extension?,E003,1,E003|E001|E002|E030,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.76
+Q004,What types of issues qualify as mitigating circumstances?,E004,1,E004|E035|E023|E007,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.09
+Q005,Where must final year project reports be submitted electronically?,E005,1,E005|E001|E038|E010,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,231.08
+Q006,How many working days after submission is feedback normally released?,E006,1,E006|E002|E001|E014,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,248.09
+Q007,Who is responsible for the final submission in a group assessment?,E007,1,E007|E005|E001|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,237.43
+Q008,Where should I check if my timetable has changed this week?,E008,1,E008|E012|E048|E019,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,243.63
+Q009,Is attendance monitored across taught sessions at Sussex?,E009,1,E009|E008|E036|E002,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,155.25
+Q010,What are final year students expected to arrange regarding dissertation supervision?,E010,1,E010|E038|E005|E037,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,228.45
+Q011,Where are marking criteria for coursework assessments published?,E011,1,E011|E001|E007|E002,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,241.34
+Q012,Where has the provisional exam timetable been published?,E012,1,E012|E001|E014|E008,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,238.01
+Q013,Are students expected to attend exams in person?,E013,1,E013|E026|E035|E025,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,162.35
+Q014,When will reassessment and resit information be published?,E014,1,E014|E004|E001|E012,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,226.31
+Q015,What has the programme handbook been updated to clarify?,E015,1,E015|E010|E034|E012,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,142.49
+Q016,What does the word count limit include and exclude?,E016,1,E016|E022|E007|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,217.76
+Q017,What must all assessed work comply with regarding academic integrity?,E017,1,E017|E007|E001|E050,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,216.57
+Q018,Where are full assessment regulations published?,E018,1,E018|E001|E014|E017,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,204.7
+Q019,When is Canvas scheduled to be unavailable for maintenance?,E019,1,E019|E020|E021|E001,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,211.56
+Q020,What should students do with coursework ahead of planned Canvas downtime?,E020,1,E020|E019|E011|E001,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,218.48
+Q021,What should I try first if Canvas will not load after maintenance?,E021,1,E021|E019|E020|E006,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,212.83
+Q022,Do student email accounts have a storage limit?,E022,1,E022|E044|E041|E034,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,204.12
+Q023,Where have Wi-Fi connectivity problems been reported?,E023,1,E023|E012|E021|E043,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,155.73
+Q024,How can I reset my Sussex university password?,E024,1,E024|E018|E002|E036,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,150.16
+Q025,Do some exams require university-managed computers?,E025,1,E025|E032|E034|E027,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,206.1
+Q026,Where is guidance for online exams available?,E026,1,E026|E035|E041|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,200.77
+Q027,When might students need VPN access to university resources?,E027,1,E027|E034|E042|E041,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,136.28
+Q028,Are lecture recordings automatically available for all sessions?,E028,1,E028|E009|E010|E002,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,151.75
+Q029,What do Turnitin similarity reports highlight?,E029,1,E029|E017|E023|E005,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,133.29
+Q030,Are extended IT support hours available during the assessment period?,E030,1,E030|E039|E002|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,208.21
+Q031,What caused the recent Sussex Direct outage?,E031,1,E031|E008|E012|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,154.24
+Q032,Is specialist software for modules available on campus computers?,E032,1,E032|E027|E025|E028,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,153.22
+Q033,When might printing services be unavailable?,E033,1,E033|E019|E028|E021,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,199.26
+Q034,Were security updates applied to university systems recently?,E034,1,E034|E043|E022|E025,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,130.5
+Q035,What should students do if technical issues prevent online exam submission?,E035,1,E035|E026|E004|E013,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,204.82
+Q036,What wellbeing support is available to Sussex students?,E036,1,E036|E018|E008|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,144.98
+Q037,How often are students encouraged to meet their academic advisor?,E037,1,E037|E010|E050|E046,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,240.4
+Q038,What should final year students ensure regarding graduation requirements?,E038,1,E038|E010|E050|E005,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.61
+Q039,Will the Library have extended opening hours during the assessment period?,E039,1,E039|E030|E002|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,212.94
+Q040,What services does the Careers and Employability Centre offer?,E040,1,E040|E036|E032|E026,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,162.65
+Q041,Where can students find student finance guidance?,E041,1,E041|E026|E004|E035,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,156.77
+Q042,What should students living in university accommodation review?,E042,1,E042|E041|E037|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,155.76
+Q043,What personal safety guidance applies on campus after dark?,E043,1,E043|E034|E035|E041,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,151.38
+Q044,What should I do if I lose my ID card?,E044,1,E044|E013|E021|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,156.17
+Q045,Where can students find information about graduation ceremonies?,E045,1,E045|E038|E041|E013,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,126.48
+Q046,What is the annual student experience survey and who is invited?,E046,1,E046|E037|E010|E013,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,222.07
+Q047,What types of events are taking place across campus this month?,E047,1,E047|E048|E043|E009,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,212.21
+Q048,When will fire alarm testing take place on campus?,E048,1,E048|E043|E047|E034,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,214.79
+Q049,By when must parking permits be renewed?,E049,1,E049|E014|E001|E019,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,202.61
+Q050,What tasks should students complete before the end of term?,E050,1,E050|E049|E001|E010,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,209.6
+Q051,What evidence is needed to support an extension request?,E003,1,E003|E030|E002|E001,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,214.88
+Q052,What can approved mitigating circumstances allow in terms of reassessment?,E004,1,E004|E014|E002|E049,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,243.62
+Q053,Where are FYP submission deadlines listed?,E005,1,E005|E001|E002|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,222.33
+Q054,Where can I view feedback on my submitted coursework?,E006,1,E006|E011|E001|E002,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,219.26
+Q055,Can peer assessment be used to adjust individual marks in group work?,E007,1,E007|E011|E017|E030,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,236.59
+Q056,What might happen if my attendance is persistently low?,E009,1,E009|E021|E013|E043,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,177.37
+Q057,Where can I find guidance on dissertation supervision frequency?,E010,1,E010|E026|E035|E004,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,232.49
+Q058,What should I do if I identify an exam timetable clash?,E012,1,E012|E035|E003|E013,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,224.57
+Q059,What identification checks are carried out at exam venues?,E013,1,E013|E035|E025|E017,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,138.92
+Q060,What determines a student's eligibility for reassessment?,E014,1,E014|E004|E038|E050,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,174.67
+Q061,Where can I find the updated programme handbook?,E015,1,E015|E018|E010|E034,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,134.37
+Q062,What happens if a submission exceeds the word count limit?,E016,1,E016|E035|E002|E022,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,231.21
+Q063,What tool does Sussex use to support academic misconduct checks?,E017,1,E017|E036|E002|E003,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,240.57
+Q064,Does an email summary replace the official assessment regulations?,E018,1,E018|E001|E017|E002,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,261.6
+Q065,What are students advised not to do during Canvas maintenance?,E019,1,E019|E011|E020|E021,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,252.73
+Q066,Who should I contact if Canvas problems persist after maintenance?,E021,1,E021|E019|E020|E006,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,242.14
+Q067,What should students delete to reduce email storage usage?,E022,1,E022|E035|E034|E042,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,274.39
+Q068,Who is investigating the Library Wi-Fi issues?,E023,1,E023|E039|E021|E043,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,181.06
+Q069,What is the key rule about sharing university passwords?,E024,1,E024|E022|E034|E017,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,171.45
+Q070,How can students book a wellbeing support appointment?,E036,1,E036|E004|E037|E030,dense,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,199.28
+Q071,If I miss a deadline without an approved extension how are penalties applied and what should I do?,E001;E002,2,E002|E001|E004|E003,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,276.73
+Q072,What is the difference between requesting an extension and submitting mitigating circumstances?,E003;E004,2,E004|E003|E002|E001,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,245.95
+Q073,How should I prepare for a submission deadline that falls close to scheduled Canvas maintenance?,E001;E019,2,E020|E019|E001|E005,dense,synthetic,0.0,1.0,0.0,1.0,,0.5,0.5,2,247.0
+Q074,If Canvas is still unavailable after maintenance ends what steps should I follow?,E021;E001,2,E021|E019|E020|E006,dense,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,252.62
+Q075,How do academic integrity rules and Turnitin similarity reports relate to each other?,E017;E029,2,E017|E029|E037|E034,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,213.98
+Q076,Where do I find marking criteria and how should I use them before submitting coursework?,E011;E001,2,E011|E001|E016|E007,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,275.35
+Q077,How do word count regulations interact with the broader assessment regulations at Sussex?,E016;E018,2,E018|E002|E003|E016,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,249.34
+Q078,What should I do if technical problems affect an online exam and where is the official guidance?,E026;E035,2,E035|E026|E004|E041,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,275.7
+Q079,How are timetable changes and attendance monitoring connected?,E008;E009,2,E009|E008|E013|E012,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,200.87
+Q080,If Canvas is down during maintenance what is the best approach to ensure I can still submit?,E019;E020,2,E020|E019|E021|E001,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,304.86
+Q081,Can I submit a late penalty appeal after the deadline using an extension request?,E002;E003,2,E002|E001|E003|E004,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,314.79
+Q082,Where should I look for resit eligibility information after results are released?,E014;E018,2,E014|E038|E005|E018,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,298.5
+Q083,If I have an exam timetable clash what steps should I take and who should I contact?,E012;E013,2,E012|E035|E003|E013,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,276.81
+Q084,How does the feedback release schedule relate to coursework submission on Canvas?,E006;E001,2,E006|E001|E019|E020,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,257.58
+Q085,If Wi-Fi issues in the Library prevent Canvas access what should I do?,E023;E021,2,E021|E023|E026|E019,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,289.02
+Q086,If my password stops working how could that affect access to Canvas and Sussex Direct?,E024;E031,2,E024|E005|E003|E021,dense,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,192.05
+Q087,During the assessment period if IT systems are unreliable where should I go for help?,E030;E031,2,E030|E003|E004|E002,dense,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,245.54
+Q088,How does the programme handbook relate to the official assessment regulations?,E015;E018,2,E015|E018|E007|E002,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,237.18
+Q089,If wellbeing issues are affecting my assessments what routes are available to me?,E036;E004,2,E004|E036|E026|E030,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,195.67
+Q090,How does feedback timing relate to marking criteria when preparing and reviewing coursework?,E006;E011,2,E011|E006|E020|E001,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,275.13
+Q091,If I need off-campus access to university resources during revision what should I use?,E027;E030,2,E027|E042|E025|E032,dense,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,193.66
+Q092,If lecture recordings are not available what is the recommended approach for revision?,E028;E039,2,E028|E004|E011|E035,dense,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,244.34
+Q093,If I am concerned about attendance during the assessment period what are the potential consequences?,E009;E037,2,E030|E039|E009|E004,dense,synthetic,0.0,0.5,0.0,1.0,,0.3333,0.25,3,241.16
+Q094,How do graduation eligibility checks relate to graduation ceremony arrangements?,E038;E045,2,E038|E045|E013|E050,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,170.36
+Q095,If I need a careers appointment during exams what service should I use and when is it available?,E040;E030,2,E040|E030|E025|E026,dense,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,249.47
+Q096,What should I do if a system outage affects my assessment submission close to the deadline?,E001;E019;E035,3,E003|E001|E002|E004,dense,synthetic,0.0,0.3333,0.0,1.0,,0.5,0.25,2,255.89
+Q097,What should I do if Canvas is unavailable for submission and Sussex Direct is also inaccessible?,E019;E031;E035,3,E005|E003|E019|E031,dense,synthetic,0.0,0.6667,0.0,1.0,,0.3333,0.5,3,239.07
+Q098,If technical issues prevent submission and assessment regulations and mitigation rules are relevant what applies?,E004;E018;E035,3,E035|E004|E002|E001,dense,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,234.03
+Q099,If I miss a deadline because of a system problem how do late penalties and contingency guidance interact?,E002;E019;E035,3,E002|E001|E035|E004,dense,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,247.3
+Q100,If illness or a wellbeing issue causes me to miss a deadline what processes and routes apply?,E036;E003;E004,3,E003|E002|E036|E001,dense,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,244.26
+Q001,What time must coursework be submitted by on Canvas?,E001,1,E001|E019|E006|E011,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,319.98
+Q002,How are late submission penalties calculated at Sussex?,E002,1,E002|E005|E001|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.6
+Q003,What must I do before the deadline to request an assessment extension?,E003,1,E003|E001|E002|E030,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,237.68
+Q004,What types of issues qualify as mitigating circumstances?,E004,1,E004|E035|E023|E021,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,179.42
+Q005,Where must final year project reports be submitted electronically?,E005,1,E005|E001|E038|E010,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,265.73
+Q006,How many working days after submission is feedback normally released?,E006,1,E006|E002|E001|E014,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,255.46
+Q007,Who is responsible for the final submission in a group assessment?,E007,1,E007|E005|E001|E004,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,247.81
+Q008,Where should I check if my timetable has changed this week?,E008,1,E008|E012|E048|E019,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,294.52
+Q009,Is attendance monitored across taught sessions at Sussex?,E009,1,E009|E008|E036|E002,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,169.19
+Q010,What are final year students expected to arrange regarding dissertation supervision?,E010,1,E010|E038|E005|E013,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,255.45
+Q011,Where are marking criteria for coursework assessments published?,E011,1,E011|E001|E007|E002,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,256.63
+Q012,Where has the provisional exam timetable been published?,E012,1,E012|E001|E035|E008,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,332.3
+Q013,Are students expected to attend exams in person?,E013,1,E013|E026|E010|E035,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,206.47
+Q014,When will reassessment and resit information be published?,E014,1,E014|E004|E001|E012,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,283.91
+Q015,What has the programme handbook been updated to clarify?,E015,1,E015|E010|E034|E012,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,263.63
+Q016,What does the word count limit include and exclude?,E016,1,E016|E022|E017|E004,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,253.97
+Q017,What must all assessed work comply with regarding academic integrity?,E017,1,E017|E007|E001|E050,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,238.63
+Q018,Where are full assessment regulations published?,E018,1,E018|E001|E014|E012,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,221.68
+Q019,When is Canvas scheduled to be unavailable for maintenance?,E019,1,E019|E020|E021|E001,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,231.53
+Q020,What should students do with coursework ahead of planned Canvas downtime?,E020,1,E020|E019|E011|E001,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.92
+Q021,What should I try first if Canvas will not load after maintenance?,E021,1,E021|E019|E020|E006,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,215.96
+Q022,Do student email accounts have a storage limit?,E022,1,E022|E044|E041|E034,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,206.94
+Q023,Where have Wi-Fi connectivity problems been reported?,E023,1,E023|E012|E021|E043,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,168.34
+Q024,How can I reset my Sussex university password?,E024,1,E024|E018|E002|E036,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,146.99
+Q025,Do some exams require university-managed computers?,E025,1,E025|E032|E034|E027,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,139.03
+Q026,Where is guidance for online exams available?,E026,1,E026|E035|E041|E010,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,176.56
+Q027,When might students need VPN access to university resources?,E027,1,E027|E034|E042|E041,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,174.41
+Q028,Are lecture recordings automatically available for all sessions?,E028,1,E028|E009|E010|E002,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,164.4
+Q029,What do Turnitin similarity reports highlight?,E029,1,E029|E017|E005|E047,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,144.39
+Q030,Are extended IT support hours available during the assessment period?,E030,1,E030|E039|E002|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,226.4
+Q031,What caused the recent Sussex Direct outage?,E031,1,E031|E008|E012|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,209.39
+Q032,Is specialist software for modules available on campus computers?,E032,1,E032|E027|E025|E028,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,168.8
+Q033,When might printing services be unavailable?,E033,1,E033|E019|E028|E021,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,211.26
+Q034,Were security updates applied to university systems recently?,E034,1,E034|E043|E022|E025,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,211.79
+Q035,What should students do if technical issues prevent online exam submission?,E035,1,E035|E026|E004|E013,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,222.81
+Q036,What wellbeing support is available to Sussex students?,E036,1,E036|E018|E008|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,161.16
+Q037,How often are students encouraged to meet their academic advisor?,E037,1,E037|E010|E026|E029,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,216.62
+Q038,What should final year students ensure regarding graduation requirements?,E038,1,E038|E010|E050|E005,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,216.69
+Q039,Will the Library have extended opening hours during the assessment period?,E039,1,E039|E030|E002|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,227.69
+Q040,What services does the Careers and Employability Centre offer?,E040,1,E040|E036|E032|E026,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,179.26
+Q041,Where can students find student finance guidance?,E041,1,E041|E026|E004|E035,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,163.14
+Q042,What should students living in university accommodation review?,E042,1,E042|E041|E037|E004,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,160.42
+Q043,What personal safety guidance applies on campus after dark?,E043,1,E043|E034|E035|E041,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,164.6
+Q044,What should I do if I lose my ID card?,E044,1,E044|E013|E021|E004,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,175.36
+Q045,Where can students find information about graduation ceremonies?,E045,1,E045|E038|E041|E018,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,168.24
+Q046,What is the annual student experience survey and who is invited?,E046,1,E046|E037|E010|E013,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,220.32
+Q047,What types of events are taking place across campus this month?,E047,1,E047|E048|E043|E009,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,218.12
+Q048,When will fire alarm testing take place on campus?,E048,1,E048|E043|E047|E034,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,218.35
+Q049,By when must parking permits be renewed?,E049,1,E049|E014|E001|E019,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,209.24
+Q050,What tasks should students complete before the end of term?,E050,1,E050|E049|E001|E010,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,211.03
+Q051,What evidence is needed to support an extension request?,E003,1,E003|E030|E002|E001,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,222.05
+Q052,What can approved mitigating circumstances allow in terms of reassessment?,E004,1,E004|E014|E002|E049,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,190.37
+Q053,Where are FYP submission deadlines listed?,E005,1,E005|E001|E002|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,221.32
+Q054,Where can I view feedback on my submitted coursework?,E006,1,E006|E011|E001|E002,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,215.63
+Q055,Can peer assessment be used to adjust individual marks in group work?,E007,1,E007|E011|E017|E030,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,224.21
+Q056,What might happen if my attendance is persistently low?,E009,1,E009|E021|E013|E043,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,168.02
+Q057,Where can I find guidance on dissertation supervision frequency?,E010,1,E010|E026|E035|E004,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,226.58
+Q058,What should I do if I identify an exam timetable clash?,E012,1,E012|E035|E003|E013,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,239.78
+Q059,What identification checks are carried out at exam venues?,E013,1,E013|E035|E025|E017,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,151.51
+Q060,What determines a student's eligibility for reassessment?,E014,1,E014|E004|E038|E050,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,169.57
+Q061,Where can I find the updated programme handbook?,E015,1,E015|E018|E041|E005,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,161.46
+Q062,What happens if a submission exceeds the word count limit?,E016,1,E016|E035|E002|E022,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.27
+Q063,What tool does Sussex use to support academic misconduct checks?,E017,1,E017|E036|E002|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,168.02
+Q064,Does an email summary replace the official assessment regulations?,E018,1,E018|E001|E002|E003,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,223.12
+Q065,What are students advised not to do during Canvas maintenance?,E019,1,E019|E011|E020|E021,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,221.53
+Q066,Who should I contact if Canvas problems persist after maintenance?,E021,1,E021|E019|E020|E006,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,221.42
+Q067,What should students delete to reduce email storage usage?,E022,1,E022|E035|E004|E034,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,208.68
+Q068,Who is investigating the Library Wi-Fi issues?,E023,1,E023|E039|E021|E036,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,162.21
+Q069,What is the key rule about sharing university passwords?,E024,1,E024|E022|E034|E017,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,216.74
+Q070,How can students book a wellbeing support appointment?,E036,1,E036|E037|E030|E041,hybrid,synthetic,1.0,1.0,1.0,1.0,,1.0,0.25,1,163.16
+Q071,If I miss a deadline without an approved extension how are penalties applied and what should I do?,E001;E002,2,E002|E001|E004|E003,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,263.49
+Q072,What is the difference between requesting an extension and submitting mitigating circumstances?,E003;E004,2,E004|E003|E002|E001,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,250.25
+Q073,How should I prepare for a submission deadline that falls close to scheduled Canvas maintenance?,E001;E019,2,E020|E019|E001|E005,hybrid,synthetic,0.0,1.0,0.0,1.0,,0.5,0.5,2,238.68
+Q074,If Canvas is still unavailable after maintenance ends what steps should I follow?,E021;E001,2,E021|E019|E020|E006,hybrid,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,182.16
+Q075,How do academic integrity rules and Turnitin similarity reports relate to each other?,E017;E029,2,E017|E029|E037|E034,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,185.44
+Q076,Where do I find marking criteria and how should I use them before submitting coursework?,E011;E001,2,E011|E001|E016|E007,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,246.32
+Q077,How do word count regulations interact with the broader assessment regulations at Sussex?,E016;E018,2,E018|E002|E003|E016,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,246.7
+Q078,What should I do if technical problems affect an online exam and where is the official guidance?,E026;E035,2,E035|E026|E004|E041,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,183.69
+Q079,How are timetable changes and attendance monitoring connected?,E008;E009,2,E009|E008|E013|E012,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,156.71
+Q080,If Canvas is down during maintenance what is the best approach to ensure I can still submit?,E019;E020,2,E020|E019|E021|E001,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,241.4
+Q081,Can I submit a late penalty appeal after the deadline using an extension request?,E002;E003,2,E002|E001|E003|E004,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,232.1
+Q082,Where should I look for resit eligibility information after results are released?,E014;E018,2,E014|E038|E005|E018,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,175.02
+Q083,If I have an exam timetable clash what steps should I take and who should I contact?,E012;E013,2,E012|E035|E003|E013,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,239.63
+Q084,How does the feedback release schedule relate to coursework submission on Canvas?,E006;E001,2,E006|E001|E019|E020,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,239.92
+Q085,If Wi-Fi issues in the Library prevent Canvas access what should I do?,E023;E021,2,E021|E023|E026|E019,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,238.44
+Q086,If my password stops working how could that affect access to Canvas and Sussex Direct?,E024;E031,2,E024|E005|E003|E021,hybrid,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,234.35
+Q087,During the assessment period if IT systems are unreliable where should I go for help?,E030;E031,2,E030|E039|E003|E004,hybrid,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,235.65
+Q088,How does the programme handbook relate to the official assessment regulations?,E015;E018,2,E015|E018|E017|E007,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,226.15
+Q089,If wellbeing issues are affecting my assessments what routes are available to me?,E036;E004,2,E004|E036|E026|E030,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,186.62
+Q090,How does feedback timing relate to marking criteria when preparing and reviewing coursework?,E006;E011,2,E011|E006|E020|E001,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,231.45
+Q091,If I need off-campus access to university resources during revision what should I use?,E027;E030,2,E027|E042|E025|E032,hybrid,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,185.97
+Q092,If lecture recordings are not available what is the recommended approach for revision?,E028;E039,2,E028|E010|E004|E011,hybrid,synthetic,0.5,0.5,1.0,1.0,,1.0,0.25,1,176.25
+Q093,If I am concerned about attendance during the assessment period what are the potential consequences?,E009;E037,2,E030|E039|E009|E004,hybrid,synthetic,0.0,0.5,0.0,1.0,,0.3333,0.25,3,228.62
+Q094,How do graduation eligibility checks relate to graduation ceremony arrangements?,E038;E045,2,E038|E045|E013|E050,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,168.37
+Q095,If I need a careers appointment during exams what service should I use and when is it available?,E040;E030,2,E040|E030|E025|E035,hybrid,synthetic,0.5,1.0,1.0,1.0,,1.0,0.5,1,250.75
+Q096,What should I do if a system outage affects my assessment submission close to the deadline?,E001;E019;E035,3,E003|E001|E002|E004,hybrid,synthetic,0.0,0.3333,0.0,1.0,,0.5,0.25,2,243.83
+Q097,What should I do if Canvas is unavailable for submission and Sussex Direct is also inaccessible?,E019;E031;E035,3,E005|E003|E019|E031,hybrid,synthetic,0.0,0.6667,0.0,1.0,,0.3333,0.5,3,233.9
+Q098,If technical issues prevent submission and assessment regulations and mitigation rules are relevant what applies?,E004;E018;E035,3,E035|E004|E002|E001,hybrid,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,238.62
+Q099,If I miss a deadline because of a system problem how do late penalties and contingency guidance interact?,E002;E019;E035,3,E002|E001|E035|E004,hybrid,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,244.07
+Q100,If illness or a wellbeing issue causes me to miss a deadline what processes and routes apply?,E036;E003;E004,3,E003|E002|E036|E001,hybrid,synthetic,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,243.42
+Q001,What did Debbie say Katie wanted for Christmas?,EN001,1,EN001|EN050|EN029|EN039,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q002,What was the big secret Debbie mentioned about the kids' Christmas presents?,EN001,1,EN001|EN035|EN007|EN033,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.3
+Q003,What can PG&E require from an ESP under Rule 22 when billing separately?,EN002,1,EN002|EN049|EN004|EN011,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.32
+Q004,What kind of security could PG&E ask EES to provide under Rule 22?,EN002,1,EN002|EN011|EN049|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.47
+Q005,How long does Jeff say Enron's WPTF membership lasts?,EN003,1,EN003|EN039|EN036|EN019,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.24
+Q006,Who did Jeff say should take over from Sue as the WPTF contact?,EN003,1,EN003|EN029|EN034|EN014,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.37
+Q007,What did Jeremy Blachman say about whether Enron is selling its California power contracts?,EN004,1,EN004|EN035|EN039|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.41
+Q008,Which company is Enron talking to about taking on the SoCal gas clients?,EN004,1,EN004|EN013|EN023|EN049,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.51
+Q009,What were the two main issues covered in the California Update from September 4?,EN005,1,EN044|EN035|EN040|EN026,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.47
+Q010,What was the Assembly Speaker's view on the Edison deal?,EN005,1,EN005|EN021|EN035|EN036,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q011,Why did the Haas School have to be evacuated on October 17?,EN006,1,EN006|EN040|EN029|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.47
+Q012,Who did Dean Tyson meet for lunch in San Francisco on October 17?,EN006,1,EN006|EN042|EN033|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.4
+Q013,What job is Carol applying for at the US Chamber of Commerce?,EN007,1,EN007|EN033|EN044|EN010,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.29
+Q014,What did Carol ask Linda Robertson about the Chamber of Commerce?,EN007,1,EN007|EN029|EN030|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.25
+Q015,What did V. John White ask Jeff about the Loretta Lynch letter?,EN008,1,EN008|EN013|EN043|EN030,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.39
+Q016,Who did Jeff suggest should be contacted about the DWR revenue hearings?,EN008,1,EN044|EN019|EN033|EN018,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.43
+Q017,How many people had confirmed for golf at the CESG retreat?,EN009,1,EN009|EN047|EN006|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.29
+Q018,What did Delaney Hunter need people to do right away about the CESG retreat?,EN009,1,EN009|EN036|EN007|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.58
+Q019,Where was the Siebel Systems talk happening and what time did it start?,EN010,1,EN010|EN036|EN042|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.51
+Q020,What was Dan Ford's educational background according to the talk invite?,EN010,1,EN021|EN007|EN035|EN010,bm25,enron,0.0,1.0,0.0,1.0,,0.25,0.25,4,0.28
+Q021,What three things did CMTA propose at Governor Davis's Economic Summit?,EN011,1,EN011|EN035|EN033|EN013,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.45
+Q022,What did Governor Davis do about SB 1197 and why did CMTA back that decision?,EN011,1,EN011|EN005|EN029|EN030,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.39
+Q023,What documents were attached to the Spring 2002 MBA registration email?,EN012,1,EN012|EN009|EN035|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q024,Where could students find the Spring 2002 registration materials online?,EN012,1,EN012|EN009|EN025|EN001,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.39
+Q025,What did V. John White say about the LA Times and the letter to the board?,EN013,1,EN013|EN008|EN043|EN030,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.41
+Q026,What was V. John White planning to do in San Diego on September 21?,EN013,1,EN013|EN008|EN018|EN033,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.49
+Q027,What did JBennett say the prehearing conference statements were limited to?,EN014,1,EN014|EN041|EN048|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.3
+Q028,What did Jim Steffes say about who should approve Mike Day's legal work?,EN015,1,EN015|EN029|EN033|EN039,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.5
+Q029,What did Jeff say New West Energy had agreed to about Edison's undercollection?,EN016,1,EN016|EN039|EN033|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q030,What did New West's PHC statement say about who should cover the undercollections?,EN016,1,EN016|EN014|EN030|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q031,What did Scott Laughlin ask Jeff about in his email?,EN017,1,EN017|EN005|EN018|EN033,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.3
+Q032,When was the AReM planning meeting and where was it being held?,EN018,1,EN018|EN035|EN033|EN005,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q033,Who did Susan Mara want to send to the AReM meeting on Enron's behalf?,EN018,1,EN018|EN029|EN034|EN009,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.31
+Q034,What was DWR's position on the July 1 suspension date in its CPUC comments?,EN019,1,EN019|EN044|EN034|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q035,What did DWR say should happen if the Commission didn't set a July 1 retroactive date?,EN019,1,EN019|EN044|EN029|EN043,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.56
+Q036,When was the deadline to comment on the utilities' DA suspension proposal?,EN020,1,EN044|EN034|EN020|EN013,bm25,enron,0.0,1.0,0.0,1.0,,0.3333,0.25,3,0.31
+Q037,What agreement was Edison advice letter 1586-E trying to put into effect?,EN021,1,EN021|EN042|EN035|EN003,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.46
+Q038,When were comments on Edison advice letter 1586-E due after the deadline was pushed back?,EN021,1,EN021|EN006|EN005|EN007,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.36
+Q039,What was the SVMG Energy Committee meeting on September 5 about?,EN022,1,EN022|EN041|EN049|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.26
+Q040,What did Catherine McKalip-Thompson want Jeff to help with for the stakeholder survey?,EN023,1,EN023|EN033|EN029|EN008,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.31
+Q041,Which customer groups did Steffes focus on in the California Strategy email?,EN024,1,EN018|EN041|EN033|EN005,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.32
+Q042,What did Steffes say Sue Mara was working on regarding the CPUC retroactive order?,EN024,1,EN034|EN024|EN029|EN033,bm25,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.49
+Q043,What did CSFB conclude about whether an SCE bankruptcy would hurt the IPPs?,EN025,1,EN025|EN036|EN044|EN029,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.42
+Q044,What phone number did Tom Briggs give out for Jeff Dasovich?,EN026,1,EN033|EN024|EN030|EN050,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.49
+Q045,What was Dan Skopec looking into when he emailed Tom Briggs?,EN026,1,EN026|EN035|EN006|EN033,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.52
+Q046,Who did Jeremy Blachman want on the call about challenging the DA suspension?,EN027,1,EN004|EN034|EN009|EN019,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.57
+Q047,What bill was Traffic School To Go trying to get passed?,EN028,1,EN028|EN035|EN005|EN042,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.45
+Q048,What was the deadline to file the Request for Rehearing with the CPUC?,EN029,1,EN029|EN035|EN044|EN005,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.37
+Q049,What legal arguments were being made in the Request for Rehearing?,EN029,1,EN029|EN035|EN040|EN006,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q050,What did Colleen Silva work on for Neiman Marcus and who handled the back cover?,EN030,1,EN030|EN029|EN034|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.53
+Q051,What were the CPUC hearings in the Assigned Commissioner's Ruling going to be about?,EN031,1,EN044|EN031|EN029|EN035,bm25,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.35
+Q052,What did Mike Smith ask Jeff to do?,EN032,1,EN029|EN019|EN042|EN024,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.19
+Q053,What did Jim Steffes say about Glenn Thomas and his role at the Pennsylvania PUC?,EN033,1,EN033|EN041|EN007|EN039,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.63
+Q054,What were the three key messages in Steffes's September 5 California Strategy email?,EN034,1,EN024|EN035|EN034|EN011,bm25,enron,0.0,1.0,0.0,1.0,,0.3333,0.25,3,0.31
+Q055,What did the Business World article argue was really behind California's energy crisis?,EN035,1,EN035|EN006|EN030|EN033,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.37
+Q056,What did Mike Jines from Reliant think about the SCE and CPUC situation?,EN036,1,EN036|EN029|EN023|EN021,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.34
+Q057,What question did Lisa Mellencamp raise about the CTC claim after the rate case settlement?,EN036,1,EN036|EN029|EN035|EN019,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.54
+Q058,What did Jim Steffes ask Jeff about in the Colorado golf email?,EN037,1,EN037|EN033|EN018|EN009,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.29
+Q059,How much was Edison allowed to spend on hedging fuel costs under the PUC deal?,EN038,1,EN038|EN035|EN005|EN021,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.61
+Q060,What was the core idea behind Enron's dual auction approach to QF contract restructuring?,EN039,1,EN039|EN006|EN035|EN038,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q061,When was the First Annual Corporate Sponsors Reception at Haas School?,EN040,1,EN040|EN006|EN035|EN007,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.34
+Q062,What RTO event was Jim Steffes involved in on Tuesday September 11?,EN041,1,EN033|EN041|EN044|EN035,bm25,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.3
+Q063,What was Enron planning to file about ARTO and MISO on September 14?,EN041,1,EN041|EN018|EN035|EN044,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.41
+Q064,What did Barry Tycholiz say he needed to talk to Jeff about on Monday?,EN042,1,EN042|EN033|EN036|EN003,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.35
+Q065,What did John Redding ask Jeff about the eight billion dollar number?,EN043,1,EN035|EN018|EN013|EN011,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.28
+Q066,What did John Redding say the SV Manufacturing Group was planning to do?,EN043,1,EN043|EN022|EN018|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.37
+Q067,When was the deadline to submit comments on the Wood Ruling?,EN044,1,EN007|EN044|EN021|EN006,bm25,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,0.26
+Q068,What was Commissioner Wood asking parties to weigh in on about the July 1 suspension?,EN044,1,EN044|EN019|EN033|EN035,bm25,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,0.33
+Q069,What did Jim Steffes say about whether to share contract details with the CPUC?,EN045,1,EN039|EN033|EN045|EN044,bm25,enron,0.0,1.0,0.0,1.0,,0.3333,0.25,3,0.31
+Q070,Who had Steffes spoken to about the CPUC's direct access questions?,EN045,1,EN044|EN029|EN016|EN018,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.28
+Q071,What does Rule 22 say about ESP creditworthiness and how was Enron pushing back on the CPUC retroactive order?,EN002;EN024,2,EN002|EN034|EN039|EN035,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.42
+Q072,When did Jeff say the WPTF membership ends and what did Steffes want to do about California legal support?,EN003;EN015,2,EN003|EN033|EN029|EN007,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.73
+Q073,What was Blachman's view on the California power contracts and what did he say about fighting the DA suspension?,EN004;EN027,2,EN035|EN033|EN036|EN024,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.6
+Q074,How did the September 4 California Update on the Edison MOU connect to Steffes's follow-up strategy email?,EN005;EN034,2,EN024|EN005|EN033|EN025,bm25,enron,0.0,0.5,0.0,1.0,,0.5,0.25,2,0.38
+Q075,What happened at Haas on October 17 and what was Delaney Hunter chasing people about around the same time?,EN006;EN009,2,EN009|EN040|EN006|EN035,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.5
+Q076,What was the SVMG Energy Committee meeting about and how did it relate to the later infrastructure update?,EN022;EN046,2,EN022|EN046|EN029|EN035,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.54
+Q077,What did the Spring 2002 MBA registration email cover and how did the Siebel talk fit in that same period?,EN012;EN010,2,EN012|EN010|EN030|EN036,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.48
+Q078,What did JBennett say about the prehearing conference and what had Jeff reported about New West Energy's position?,EN014;EN016,2,EN014|EN016|EN039|EN006,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.48
+Q079,What was on the AReM planning meeting agenda and what did the CPUC one-pager say about next steps?,EN018;EN029,2,EN018|EN029|EN024|EN034,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.39
+Q080,What did DWR argue in its CPUC comments and what were the utilities proposing for implementing the DA suspension?,EN019;EN020,2,EN029|EN044|EN035|EN024,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.4
+Q081,What did Dan Douglass say about the Edison advice letter and what was Steffes's view on sharing information with the CPUC?,EN021;EN045,2,EN021|EN044|EN003|EN005,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.43
+Q082,What did CSFB conclude about an SCE bankruptcy and what did Lisa Mellencamp hear from the Reliant contact?,EN025;EN036,2,EN025|EN036|EN029|EN030,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.4
+Q083,What did Tom Briggs tell the House staffer about Jeff and what was Blachman saying about challenging the suspension?,EN026;EN027,2,EN033|EN035|EN004|EN007,bm25,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,0.47
+Q084,What was the Business World article's argument and what action items did Steffes set out in his September 5 email?,EN035;EN034,2,EN035|EN029|EN033|EN041,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.48
+Q085,What did the CPUC Assigned Commissioner's Ruling set up and what was the Wood Ruling asking people to respond to?,EN031;EN044,2,EN044|EN014|EN029|EN035,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.71
+Q086,What did Barry Tycholiz say about the DWR meeting and what did Jeff say about the Edison PUC bailout?,EN042;EN038,2,EN029|EN042|EN039|EN038,bm25,enron,0.0,1.0,0.0,1.0,,0.5,0.5,2,0.53
+Q087,What did John Redding say about the business coalition letter and what was Commissioner Wood asking about suspension dates?,EN043;EN044,2,EN044|EN035|EN007|EN043,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.45
+Q088,What did the PG&E advice letter cover and what was the SVMG electrical infrastructure update about?,EN049;EN046,2,EN046|EN049|EN021|EN002,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.67
+Q089,What did the DWR payment email say about February 2001 and what had Comnes forwarded about the CPUC hearing?,EN050;EN031,2,EN050|EN029|EN036|EN044,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.61
+Q090,What did Shelanski say about cancelling class and what did the EBS call email say about that week?,EN047;EN048,2,EN047|EN030|EN029|EN039,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.64
+Q091,What did Steffes say about Boeing in the California Strategy email and what were Blachman and the CPUC one-pager saying about the DA challenge?,EN024;EN027;EN029,3,EN024|EN029|EN035|EN034,bm25,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.7
+Q092,What did the CPUC one-pager say about suspending direct access what was the Wood Ruling asking about and what did Steffes say about sharing contract info?,EN029;EN044;EN045,3,EN044|EN029|EN035|EN033,bm25,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.64
+Q093,What was DWR's position on July 1 what were the utilities proposing for the suspension and what legal grounds was the rehearing based on?,EN019;EN020;EN029,3,EN029|EN044|EN035|EN019,bm25,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,0.53
+Q094,What had Jeff said about New West Energy what did JBennett say the PHC covered and what was the Wood Ruling asking people to comment on?,EN016;EN014;EN044,3,EN014|EN016|EN044|EN035,bm25,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,0.52
+Q095,What did the September 4 California Update say about the Edison MOU what key messages did Steffes set out and what was Blachman saying about fighting the DA suspension?,EN005;EN034;EN027,3,EN035|EN033|EN024|EN005,bm25,enron,0.0,0.3333,0.0,1.0,,0.25,0.25,4,0.72
+Q096,What did Jeff say about Enron's WPTF membership and what did Steffes want to do about California legal support?,EN003;EN015,2,EN003|EN033|EN029|EN036,bm25,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,0.64
+Q097,What was the CMTA Legislative Weekly saying about the economic summit and what did the California Strategy email say about trade associations?,EN011;EN024,2,EN011|EN024|EN007|EN035,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.56
+Q098,What did Colleen Silva say about the Neiman Marcus catalog and what did Scott Laughlin ask about?,EN030;EN017,2,EN030|EN029|EN017|EN035,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.57
+Q099,What did Mike Etringer say about the dual auction idea and what was Steffes asking about the Colorado golf trip?,EN039;EN037,2,EN039|EN037|EN035|EN033,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.41
+Q100,What did the DWR payment email say about February 2001 and what did the EBS call email say about the Monday schedule?,EN050;EN048,2,EN050|EN048|EN030|EN018,bm25,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,0.57
+Q001,What did Debbie say Katie wanted for Christmas?,EN001,1,EN001|EN050|EN008|EN006,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1599.79
+Q002,What was the big secret Debbie mentioned about the kids' Christmas presents?,EN001,1,EN001|EN050|EN006|EN033,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1416.46
+Q003,What can PG&E require from an ESP under Rule 22 when billing separately?,EN002,1,EN002|EN049|EN004|EN016,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1330.18
+Q004,What kind of security could PG&E ask EES to provide under Rule 22?,EN002,1,EN002|EN049|EN029|EN024,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1291.02
+Q005,How long does Jeff say Enron's WPTF membership lasts?,EN003,1,EN003|EN039|EN023|EN014,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1313.34
+Q006,Who did Jeff say should take over from Sue as the WPTF contact?,EN003,1,EN003|EN014|EN034|EN033,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1322.96
+Q007,What did Jeremy Blachman say about whether Enron is selling its California power contracts?,EN004,1,EN004|EN027|EN035|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1299.89
+Q008,Which company is Enron talking to about taking on the SoCal gas clients?,EN004,1,EN004|EN008|EN023|EN039,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1303.15
+Q009,What were the two main issues covered in the California Update from September 4?,EN005,1,EN005|EN035|EN011|EN033,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1295.05
+Q010,What was the Assembly Speaker's view on the Edison deal?,EN005,1,EN005|EN016|EN021|EN038,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1311.93
+Q011,Why did the Haas School have to be evacuated on October 17?,EN006,1,EN006|EN040|EN035|EN033,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1305.57
+Q012,Who did Dean Tyson meet for lunch in San Francisco on October 17?,EN006,1,EN006|EN033|EN040|EN018,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1300.68
+Q013,What job is Carol applying for at the US Chamber of Commerce?,EN007,1,EN007|EN018|EN011|EN029,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1348.72
+Q014,What did Carol ask Linda Robertson about the Chamber of Commerce?,EN007,1,EN007|EN033|EN018|EN029,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1324.56
+Q015,What did V. John White ask Jeff about the Loretta Lynch letter?,EN008,1,EN008|EN043|EN013|EN003,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1289.9
+Q016,Who did Jeff suggest should be contacted about the DWR revenue hearings?,EN008,1,EN031|EN043|EN044|EN013,dense,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1310.13
+Q017,How many people had confirmed for golf at the CESG retreat?,EN009,1,EN009|EN017|EN037|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1288.37
+Q018,What did Delaney Hunter need people to do right away about the CESG retreat?,EN009,1,EN009|EN006|EN036|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1277.8
+Q019,Where was the Siebel Systems talk happening and what time did it start?,EN010,1,EN010|EN036|EN041|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1306.86
+Q020,What was Dan Ford's educational background according to the talk invite?,EN010,1,EN010|EN033|EN003|EN006,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1284.25
+Q021,What three things did CMTA propose at Governor Davis's Economic Summit?,EN011,1,EN011|EN024|EN005|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1304.01
+Q022,What did Governor Davis do about SB 1197 and why did CMTA back that decision?,EN011,1,EN011|EN024|EN005|EN034,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1281.5
+Q023,What documents were attached to the Spring 2002 MBA registration email?,EN012,1,EN012|EN029|EN009|EN050,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1358.89
+Q024,Where could students find the Spring 2002 registration materials online?,EN012,1,EN012|EN044|EN040|EN009,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1336.51
+Q025,What did V. John White say about the LA Times and the letter to the board?,EN013,1,EN013|EN008|EN043|EN007,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1339.03
+Q026,What was V. John White planning to do in San Diego on September 21?,EN013,1,EN013|EN008|EN033|EN041,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1254.32
+Q027,What did JBennett say the prehearing conference statements were limited to?,EN014,1,EN014|EN031|EN029|EN018,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1269.5
+Q028,What did Jim Steffes say about who should approve Mike Day's legal work?,EN015,1,EN015|EN034|EN033|EN045,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1277.45
+Q029,What did Jeff say New West Energy had agreed to about Edison's undercollection?,EN016,1,EN016|EN038|EN039|EN021,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1162.42
+Q030,What did New West's PHC statement say about who should cover the undercollections?,EN016,1,EN016|EN014|EN029|EN044,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1294.18
+Q031,What did Scott Laughlin ask Jeff about in his email?,EN017,1,EN018|EN036|EN001|EN008,dense,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1295.45
+Q032,When was the AReM planning meeting and where was it being held?,EN018,1,EN018|EN029|EN022|EN040,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.53
+Q033,Who did Susan Mara want to send to the AReM meeting on Enron's behalf?,EN018,1,EN018|EN029|EN034|EN019,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1297.65
+Q034,What was DWR's position on the July 1 suspension date in its CPUC comments?,EN019,1,EN044|EN029|EN043|EN031,dense,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1320.32
+Q035,What did DWR say should happen if the Commission didn't set a July 1 retroactive date?,EN019,1,EN044|EN029|EN043|EN034,dense,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1340.13
+Q036,When was the deadline to comment on the utilities' DA suspension proposal?,EN020,1,EN020|EN044|EN024|EN034,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1327.29
+Q037,What agreement was Edison advice letter 1586-E trying to put into effect?,EN021,1,EN021|EN016|EN049|EN005,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1329.37
+Q038,When were comments on Edison advice letter 1586-E due after the deadline was pushed back?,EN021,1,EN021|EN049|EN005|EN044,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1320.47
+Q039,What was the SVMG Energy Committee meeting on September 5 about?,EN022,1,EN022|EN046|EN049|EN041,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1362.16
+Q040,What did Catherine McKalip-Thompson want Jeff to help with for the stakeholder survey?,EN023,1,EN023|EN018|EN004|EN013,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.0
+Q041,Which customer groups did Steffes focus on in the California Strategy email?,EN024,1,EN034|EN024|EN015|EN033,dense,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,1287.07
+Q042,What did Steffes say Sue Mara was working on regarding the CPUC retroactive order?,EN024,1,EN034|EN024|EN029|EN045,dense,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,1340.5
+Q043,What did CSFB conclude about whether an SCE bankruptcy would hurt the IPPs?,EN025,1,EN025|EN036|EN021|EN038,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1323.68
+Q044,What phone number did Tom Briggs give out for Jeff Dasovich?,EN026,1,EN026|EN018|EN001|EN008,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1313.3
+Q045,What was Dan Skopec looking into when he emailed Tom Briggs?,EN026,1,EN026|EN006|EN003|EN050,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1352.59
+Q046,Who did Jeremy Blachman want on the call about challenging the DA suspension?,EN027,1,EN027|EN034|EN020|EN024,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1385.13
+Q047,What bill was Traffic School To Go trying to get passed?,EN028,1,EN028|EN005|EN006|EN029,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1321.65
+Q048,What was the deadline to file the Request for Rehearing with the CPUC?,EN029,1,EN029|EN036|EN021|EN034,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.0
+Q049,What legal arguments were being made in the Request for Rehearing?,EN029,1,EN029|EN014|EN034|EN005,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1305.34
+Q050,What did Colleen Silva work on for Neiman Marcus and who handled the back cover?,EN030,1,EN030|EN013|EN007|EN019,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1303.44
+Q051,What were the CPUC hearings in the Assigned Commissioner's Ruling going to be about?,EN031,1,EN031|EN029|EN044|EN036,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1320.59
+Q052,What did Mike Smith ask Jeff to do?,EN032,1,EN032|EN036|EN018|EN004,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1321.01
+Q053,What did Jim Steffes say about Glenn Thomas and his role at the Pennsylvania PUC?,EN033,1,EN033|EN045|EN015|EN034,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1317.6
+Q054,What were the three key messages in Steffes's September 5 California Strategy email?,EN034,1,EN034|EN024|EN033|EN015,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1353.4
+Q055,What did the Business World article argue was really behind California's energy crisis?,EN035,1,EN035|EN011|EN026|EN034,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1368.07
+Q056,What did Mike Jines from Reliant think about the SCE and CPUC situation?,EN036,1,EN036|EN029|EN034|EN021,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1335.96
+Q057,What question did Lisa Mellencamp raise about the CTC claim after the rate case settlement?,EN036,1,EN036|EN016|EN029|EN015,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1354.04
+Q058,What did Jim Steffes ask Jeff about in the Colorado golf email?,EN037,1,EN037|EN033|EN045|EN015,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1341.15
+Q059,How much was Edison allowed to spend on hedging fuel costs under the PUC deal?,EN038,1,EN038|EN016|EN035|EN021,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1325.44
+Q060,What was the core idea behind Enron's dual auction approach to QF contract restructuring?,EN039,1,EN039|EN013|EN023|EN008,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1326.48
+Q061,When was the First Annual Corporate Sponsors Reception at Haas School?,EN040,1,EN040|EN006|EN012|EN010,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1331.39
+Q062,What RTO event was Jim Steffes involved in on Tuesday September 11?,EN041,1,EN041|EN033|EN034|EN024,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1301.33
+Q063,What was Enron planning to file about ARTO and MISO on September 14?,EN041,1,EN041|EN013|EN023|EN039,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1299.13
+Q064,What did Barry Tycholiz say he needed to talk to Jeff about on Monday?,EN042,1,EN042|EN038|EN018|EN036,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1296.9
+Q065,What did John Redding ask Jeff about the eight billion dollar number?,EN043,1,EN043|EN018|EN035|EN008,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1305.6
+Q066,What did John Redding say the SV Manufacturing Group was planning to do?,EN043,1,EN043|EN046|EN022|EN011,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1299.93
+Q067,When was the deadline to submit comments on the Wood Ruling?,EN044,1,EN044|EN005|EN021|EN031,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1309.03
+Q068,What was Commissioner Wood asking parties to weigh in on about the July 1 suspension?,EN044,1,EN044|EN043|EN029|EN020,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1372.5
+Q069,What did Jim Steffes say about whether to share contract details with the CPUC?,EN045,1,EN045|EN034|EN024|EN036,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1352.53
+Q070,Who had Steffes spoken to about the CPUC's direct access questions?,EN045,1,EN045|EN034|EN029|EN044,dense,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1292.25
+Q071,What does Rule 22 say about ESP creditworthiness and how was Enron pushing back on the CPUC retroactive order?,EN002;EN024,2,EN002|EN029|EN024|EN014,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1293.94
+Q072,When did Jeff say the WPTF membership ends and what did Steffes want to do about California legal support?,EN003;EN015,2,EN015|EN024|EN033|EN003,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1287.66
+Q073,What was Blachman's view on the California power contracts and what did he say about fighting the DA suspension?,EN004;EN027,2,EN027|EN004|EN024|EN020,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1300.29
+Q074,How did the September 4 California Update on the Edison MOU connect to Steffes's follow-up strategy email?,EN005;EN034,2,EN005|EN034|EN024|EN033,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1333.59
+Q075,What happened at Haas on October 17 and what was Delaney Hunter chasing people about around the same time?,EN006;EN009,2,EN006|EN040|EN009|EN033,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1210.83
+Q076,What was the SVMG Energy Committee meeting about and how did it relate to the later infrastructure update?,EN022;EN046,2,EN046|EN022|EN049|EN041,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1336.48
+Q077,What did the Spring 2002 MBA registration email cover and how did the Siebel talk fit in that same period?,EN012;EN010,2,EN012|EN010|EN036|EN050,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1332.71
+Q078,What did JBennett say about the prehearing conference and what had Jeff reported about New West Energy's position?,EN014;EN016,2,EN014|EN016|EN018|EN031,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1347.97
+Q079,What was on the AReM planning meeting agenda and what did the CPUC one-pager say about next steps?,EN018;EN029,2,EN029|EN018|EN024|EN034,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1356.54
+Q080,What did DWR argue in its CPUC comments and what were the utilities proposing for implementing the DA suspension?,EN019;EN020,2,EN020|EN044|EN034|EN024,dense,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1346.53
+Q081,What did Dan Douglass say about the Edison advice letter and what was Steffes's view on sharing information with the CPUC?,EN021;EN045,2,EN021|EN049|EN003|EN034,dense,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1358.28
+Q082,What did CSFB conclude about an SCE bankruptcy and what did Lisa Mellencamp hear from the Reliant contact?,EN025;EN036,2,EN036|EN025|EN038|EN021,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1331.02
+Q083,What did Tom Briggs tell the House staffer about Jeff and what was Blachman saying about challenging the suspension?,EN026;EN027,2,EN027|EN026|EN033|EN036,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1310.18
+Q084,What was the Business World article's argument and what action items did Steffes set out in his September 5 email?,EN035;EN034,2,EN034|EN024|EN045|EN033,dense,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1335.73
+Q085,What did the CPUC Assigned Commissioner's Ruling set up and what was the Wood Ruling asking people to respond to?,EN031;EN044,2,EN031|EN044|EN029|EN021,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1334.41
+Q086,What did Barry Tycholiz say about the DWR meeting and what did Jeff say about the Edison PUC bailout?,EN042;EN038,2,EN038|EN042|EN016|EN033,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1317.12
+Q087,What did John Redding say about the business coalition letter and what was Commissioner Wood asking about suspension dates?,EN043;EN044,2,EN044|EN043|EN024|EN013,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1297.24
+Q088,What did the PG&E advice letter cover and what was the SVMG electrical infrastructure update about?,EN049;EN046,2,EN046|EN049|EN022|EN021,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1275.05
+Q089,What did the DWR payment email say about February 2001 and what had Comnes forwarded about the CPUC hearing?,EN050;EN031,2,EN050|EN031|EN036|EN045,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1302.48
+Q090,What did Shelanski say about cancelling class and what did the EBS call email say about that week?,EN047;EN048,2,EN047|EN006|EN048|EN036,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1288.07
+Q091,What did Steffes say about Boeing in the California Strategy email and what were Blachman and the CPUC one-pager saying about the DA challenge?,EN024;EN027;EN029,3,EN034|EN024|EN027|EN045,dense,enron,0.0,0.6667,0.0,1.0,,0.5,0.5,2,1375.67
+Q092,What did the CPUC one-pager say about suspending direct access what was the Wood Ruling asking about and what did Steffes say about sharing contract info?,EN029;EN044;EN045,3,EN029|EN044|EN045|EN024,dense,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,1336.38
+Q093,What was DWR's position on July 1 what were the utilities proposing for the suspension and what legal grounds was the rehearing based on?,EN019;EN020;EN029,3,EN020|EN044|EN043|EN029,dense,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,1289.02
+Q094,What had Jeff said about New West Energy what did JBennett say the PHC covered and what was the Wood Ruling asking people to comment on?,EN016;EN014;EN044,3,EN016|EN014|EN031|EN044,dense,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,1295.25
+Q095,What did the September 4 California Update say about the Edison MOU what key messages did Steffes set out and what was Blachman saying about fighting the DA suspension?,EN005;EN034;EN027,3,EN005|EN033|EN034|EN027,dense,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,1310.19
+Q096,What did Jeff say about Enron's WPTF membership and what did Steffes want to do about California legal support?,EN003;EN015,2,EN015|EN003|EN024|EN023,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1310.78
+Q097,What was the CMTA Legislative Weekly saying about the economic summit and what did the California Strategy email say about trade associations?,EN011;EN024,2,EN011|EN024|EN034|EN043,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1345.09
+Q098,What did Colleen Silva say about the Neiman Marcus catalog and what did Scott Laughlin ask about?,EN030;EN017,2,EN030|EN013|EN019|EN006,dense,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1325.38
+Q099,What did Mike Etringer say about the dual auction idea and what was Steffes asking about the Colorado golf trip?,EN039;EN037,2,EN039|EN037|EN015|EN034,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1336.0
+Q100,What did the DWR payment email say about February 2001 and what did the EBS call email say about the Monday schedule?,EN050;EN048,2,EN050|EN042|EN048|EN031,dense,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1388.85
+Q001,What did Debbie say Katie wanted for Christmas?,EN001,1,EN001|EN050|EN008|EN006,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1596.42
+Q002,What was the big secret Debbie mentioned about the kids' Christmas presents?,EN001,1,EN001|EN050|EN006|EN033,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1423.04
+Q003,What can PG&E require from an ESP under Rule 22 when billing separately?,EN002,1,EN002|EN049|EN004|EN016,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1357.37
+Q004,What kind of security could PG&E ask EES to provide under Rule 22?,EN002,1,EN002|EN049|EN029|EN024,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1331.48
+Q005,How long does Jeff say Enron's WPTF membership lasts?,EN003,1,EN003|EN039|EN023|EN014,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1344.08
+Q006,Who did Jeff say should take over from Sue as the WPTF contact?,EN003,1,EN003|EN014|EN034|EN033,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1338.42
+Q007,What did Jeremy Blachman say about whether Enron is selling its California power contracts?,EN004,1,EN004|EN027|EN035|EN013,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1368.56
+Q008,Which company is Enron talking to about taking on the SoCal gas clients?,EN004,1,EN004|EN008|EN023|EN039,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1469.44
+Q009,What were the two main issues covered in the California Update from September 4?,EN005,1,EN005|EN035|EN011|EN033,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1403.81
+Q010,What was the Assembly Speaker's view on the Edison deal?,EN005,1,EN005|EN016|EN021|EN038,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1390.56
+Q011,Why did the Haas School have to be evacuated on October 17?,EN006,1,EN006|EN040|EN035|EN033,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1389.07
+Q012,Who did Dean Tyson meet for lunch in San Francisco on October 17?,EN006,1,EN006|EN033|EN040|EN018,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1379.23
+Q013,What job is Carol applying for at the US Chamber of Commerce?,EN007,1,EN007|EN018|EN011|EN029,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1410.23
+Q014,What did Carol ask Linda Robertson about the Chamber of Commerce?,EN007,1,EN007|EN033|EN018|EN029,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1411.82
+Q015,What did V. John White ask Jeff about the Loretta Lynch letter?,EN008,1,EN008|EN043|EN013|EN018,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1366.77
+Q016,Who did Jeff suggest should be contacted about the DWR revenue hearings?,EN008,1,EN031|EN043|EN044|EN013,hybrid,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1384.3
+Q017,How many people had confirmed for golf at the CESG retreat?,EN009,1,EN009|EN017|EN037|EN040,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1321.82
+Q018,What did Delaney Hunter need people to do right away about the CESG retreat?,EN009,1,EN009|EN036|EN006|EN029,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1337.57
+Q019,Where was the Siebel Systems talk happening and what time did it start?,EN010,1,EN010|EN036|EN041|EN013,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1307.3
+Q020,What was Dan Ford's educational background according to the talk invite?,EN010,1,EN010|EN033|EN003|EN006,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.64
+Q021,What three things did CMTA propose at Governor Davis's Economic Summit?,EN011,1,EN011|EN024|EN005|EN013,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1343.6
+Q022,What did Governor Davis do about SB 1197 and why did CMTA back that decision?,EN011,1,EN011|EN024|EN005|EN034,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1375.62
+Q023,What documents were attached to the Spring 2002 MBA registration email?,EN012,1,EN012|EN029|EN009|EN050,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1338.88
+Q024,Where could students find the Spring 2002 registration materials online?,EN012,1,EN012|EN044|EN040|EN009,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1243.88
+Q025,What did V. John White say about the LA Times and the letter to the board?,EN013,1,EN013|EN008|EN043|EN007,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1267.06
+Q026,What was V. John White planning to do in San Diego on September 21?,EN013,1,EN013|EN008|EN033|EN041,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1288.55
+Q027,What did JBennett say the prehearing conference statements were limited to?,EN014,1,EN014|EN031|EN002|EN018,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1303.27
+Q028,What did Jim Steffes say about who should approve Mike Day's legal work?,EN015,1,EN015|EN034|EN033|EN045,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1341.37
+Q029,What did Jeff say New West Energy had agreed to about Edison's undercollection?,EN016,1,EN016|EN038|EN039|EN021,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1155.64
+Q030,What did New West's PHC statement say about who should cover the undercollections?,EN016,1,EN016|EN014|EN044|EN033,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1343.82
+Q031,What did Scott Laughlin ask Jeff about in his email?,EN017,1,EN018|EN017|EN036|EN008,hybrid,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,1334.0
+Q032,When was the AReM planning meeting and where was it being held?,EN018,1,EN018|EN029|EN022|EN040,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1314.45
+Q033,Who did Susan Mara want to send to the AReM meeting on Enron's behalf?,EN018,1,EN018|EN029|EN034|EN019,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1287.24
+Q034,What was DWR's position on the July 1 suspension date in its CPUC comments?,EN019,1,EN029|EN044|EN043|EN031,hybrid,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1324.0
+Q035,What did DWR say should happen if the Commission didn't set a July 1 retroactive date?,EN019,1,EN044|EN043|EN029|EN034,hybrid,enron,0.0,0.0,0.0,0.0,,0.0,0.0,0,1307.95
+Q036,When was the deadline to comment on the utilities' DA suspension proposal?,EN020,1,EN020|EN044|EN024|EN034,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1334.14
+Q037,What agreement was Edison advice letter 1586-E trying to put into effect?,EN021,1,EN021|EN016|EN049|EN005,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1334.23
+Q038,When were comments on Edison advice letter 1586-E due after the deadline was pushed back?,EN021,1,EN021|EN049|EN005|EN044,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1321.93
+Q039,What was the SVMG Energy Committee meeting on September 5 about?,EN022,1,EN022|EN046|EN049|EN041,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1341.81
+Q040,What did Catherine McKalip-Thompson want Jeff to help with for the stakeholder survey?,EN023,1,EN023|EN018|EN004|EN013,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1297.26
+Q041,Which customer groups did Steffes focus on in the California Strategy email?,EN024,1,EN034|EN024|EN015|EN033,hybrid,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,1312.46
+Q042,What did Steffes say Sue Mara was working on regarding the CPUC retroactive order?,EN024,1,EN034|EN024|EN029|EN045,hybrid,enron,0.0,1.0,0.0,1.0,,0.5,0.25,2,1342.83
+Q043,What did CSFB conclude about whether an SCE bankruptcy would hurt the IPPs?,EN025,1,EN025|EN036|EN021|EN038,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.18
+Q044,What phone number did Tom Briggs give out for Jeff Dasovich?,EN026,1,EN026|EN018|EN001|EN008,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1367.45
+Q045,What was Dan Skopec looking into when he emailed Tom Briggs?,EN026,1,EN026|EN006|EN003|EN036,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1363.73
+Q046,Who did Jeremy Blachman want on the call about challenging the DA suspension?,EN027,1,EN027|EN034|EN004|EN020,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1311.17
+Q047,What bill was Traffic School To Go trying to get passed?,EN028,1,EN028|EN005|EN029|EN034,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1347.56
+Q048,What was the deadline to file the Request for Rehearing with the CPUC?,EN029,1,EN029|EN036|EN021|EN034,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1313.36
+Q049,What legal arguments were being made in the Request for Rehearing?,EN029,1,EN029|EN014|EN005|EN036,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1309.98
+Q050,What did Colleen Silva work on for Neiman Marcus and who handled the back cover?,EN030,1,EN030|EN013|EN007|EN018,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1321.61
+Q051,What were the CPUC hearings in the Assigned Commissioner's Ruling going to be about?,EN031,1,EN031|EN029|EN044|EN036,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1337.7
+Q052,What did Mike Smith ask Jeff to do?,EN032,1,EN032|EN036|EN018|EN004,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1336.54
+Q053,What did Jim Steffes say about Glenn Thomas and his role at the Pennsylvania PUC?,EN033,1,EN033|EN015|EN034|EN024,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1351.62
+Q054,What were the three key messages in Steffes's September 5 California Strategy email?,EN034,1,EN034|EN024|EN033|EN015,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1353.88
+Q055,What did the Business World article argue was really behind California's energy crisis?,EN035,1,EN035|EN011|EN026|EN034,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1353.26
+Q056,What did Mike Jines from Reliant think about the SCE and CPUC situation?,EN036,1,EN036|EN029|EN034|EN021,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1355.94
+Q057,What question did Lisa Mellencamp raise about the CTC claim after the rate case settlement?,EN036,1,EN036|EN016|EN029|EN015,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1336.69
+Q058,What did Jim Steffes ask Jeff about in the Colorado golf email?,EN037,1,EN037|EN045|EN033|EN015,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1350.2
+Q059,How much was Edison allowed to spend on hedging fuel costs under the PUC deal?,EN038,1,EN038|EN016|EN035|EN021,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1356.89
+Q060,What was the core idea behind Enron's dual auction approach to QF contract restructuring?,EN039,1,EN039|EN013|EN023|EN008,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1366.69
+Q061,When was the First Annual Corporate Sponsors Reception at Haas School?,EN040,1,EN040|EN006|EN012|EN010,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1294.24
+Q062,What RTO event was Jim Steffes involved in on Tuesday September 11?,EN041,1,EN041|EN033|EN034|EN024,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1314.76
+Q063,What was Enron planning to file about ARTO and MISO on September 14?,EN041,1,EN041|EN013|EN023|EN039,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1305.35
+Q064,What did Barry Tycholiz say he needed to talk to Jeff about on Monday?,EN042,1,EN042|EN018|EN036|EN008,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1307.66
+Q065,What did John Redding ask Jeff about the eight billion dollar number?,EN043,1,EN043|EN018|EN035|EN008,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1302.39
+Q066,What did John Redding say the SV Manufacturing Group was planning to do?,EN043,1,EN043|EN046|EN022|EN011,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1331.43
+Q067,When was the deadline to submit comments on the Wood Ruling?,EN044,1,EN044|EN021|EN031|EN020,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1404.74
+Q068,What was Commissioner Wood asking parties to weigh in on about the July 1 suspension?,EN044,1,EN044|EN043|EN029|EN020,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1333.45
+Q069,What did Jim Steffes say about whether to share contract details with the CPUC?,EN045,1,EN045|EN034|EN024|EN036,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1361.88
+Q070,Who had Steffes spoken to about the CPUC's direct access questions?,EN045,1,EN045|EN034|EN029|EN024,hybrid,enron,1.0,1.0,1.0,1.0,,1.0,0.25,1,1311.77
+Q071,What does Rule 22 say about ESP creditworthiness and how was Enron pushing back on the CPUC retroactive order?,EN002;EN024,2,EN002|EN029|EN034|EN024,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1298.24
+Q072,When did Jeff say the WPTF membership ends and what did Steffes want to do about California legal support?,EN003;EN015,2,EN015|EN024|EN033|EN003,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1351.67
+Q073,What was Blachman's view on the California power contracts and what did he say about fighting the DA suspension?,EN004;EN027,2,EN027|EN004|EN024|EN020,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1326.5
+Q074,How did the September 4 California Update on the Edison MOU connect to Steffes's follow-up strategy email?,EN005;EN034,2,EN005|EN034|EN024|EN033,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1410.9
+Q075,What happened at Haas on October 17 and what was Delaney Hunter chasing people about around the same time?,EN006;EN009,2,EN006|EN040|EN009|EN033,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1226.93
+Q076,What was the SVMG Energy Committee meeting about and how did it relate to the later infrastructure update?,EN022;EN046,2,EN046|EN022|EN049|EN041,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1333.54
+Q077,What did the Spring 2002 MBA registration email cover and how did the Siebel talk fit in that same period?,EN012;EN010,2,EN012|EN010|EN036|EN007,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1358.91
+Q078,What did JBennett say about the prehearing conference and what had Jeff reported about New West Energy's position?,EN014;EN016,2,EN014|EN016|EN018|EN031,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1446.32
+Q079,What was on the AReM planning meeting agenda and what did the CPUC one-pager say about next steps?,EN018;EN029,2,EN029|EN018|EN024|EN034,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1315.49
+Q080,What did DWR argue in its CPUC comments and what were the utilities proposing for implementing the DA suspension?,EN019;EN020,2,EN020|EN034|EN024|EN044,hybrid,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1339.52
+Q081,What did Dan Douglass say about the Edison advice letter and what was Steffes's view on sharing information with the CPUC?,EN021;EN045,2,EN021|EN049|EN003|EN034,hybrid,enron,0.5,0.5,1.0,1.0,,1.0,0.25,1,1360.37
+Q082,What did CSFB conclude about an SCE bankruptcy and what did Lisa Mellencamp hear from the Reliant contact?,EN025;EN036,2,EN036|EN025|EN038|EN021,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1406.5
+Q083,What did Tom Briggs tell the House staffer about Jeff and what was Blachman saying about challenging the suspension?,EN026;EN027,2,EN027|EN026|EN004|EN036,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1338.22
+Q084,What was the Business World article's argument and what action items did Steffes set out in his September 5 email?,EN035;EN034,2,EN034|EN035|EN024|EN045,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1317.96
+Q085,What did the CPUC Assigned Commissioner's Ruling set up and what was the Wood Ruling asking people to respond to?,EN031;EN044,2,EN031|EN044|EN029|EN021,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1341.67
+Q086,What did Barry Tycholiz say about the DWR meeting and what did Jeff say about the Edison PUC bailout?,EN042;EN038,2,EN038|EN042|EN016|EN033,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1333.99
+Q087,What did John Redding say about the business coalition letter and what was Commissioner Wood asking about suspension dates?,EN043;EN044,2,EN044|EN043|EN013|EN020,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1333.27
+Q088,What did the PG&E advice letter cover and what was the SVMG electrical infrastructure update about?,EN049;EN046,2,EN046|EN049|EN022|EN021,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1294.78
+Q089,What did the DWR payment email say about February 2001 and what had Comnes forwarded about the CPUC hearing?,EN050;EN031,2,EN050|EN031|EN036|EN045,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1390.25
+Q090,What did Shelanski say about cancelling class and what did the EBS call email say about that week?,EN047;EN048,2,EN047|EN048|EN006|EN036,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1365.74
+Q091,What did Steffes say about Boeing in the California Strategy email and what were Blachman and the CPUC one-pager saying about the DA challenge?,EN024;EN027;EN029,3,EN034|EN024|EN027|EN045,hybrid,enron,0.0,0.6667,0.0,1.0,,0.5,0.5,2,1314.81
+Q092,What did the CPUC one-pager say about suspending direct access what was the Wood Ruling asking about and what did Steffes say about sharing contract info?,EN029;EN044;EN045,3,EN029|EN044|EN045|EN024,hybrid,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,1302.65
+Q093,What was DWR's position on July 1 what were the utilities proposing for the suspension and what legal grounds was the rehearing based on?,EN019;EN020;EN029,3,EN020|EN044|EN043|EN029,hybrid,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,1327.54
+Q094,What had Jeff said about New West Energy what did JBennett say the PHC covered and what was the Wood Ruling asking people to comment on?,EN016;EN014;EN044,3,EN016|EN014|EN031|EN044,hybrid,enron,0.3333,1.0,1.0,1.0,,1.0,0.75,1,1325.81
+Q095,What did the September 4 California Update say about the Edison MOU what key messages did Steffes set out and what was Blachman saying about fighting the DA suspension?,EN005;EN034;EN027,3,EN005|EN033|EN034|EN024,hybrid,enron,0.3333,0.6667,1.0,1.0,,1.0,0.5,1,1360.73
+Q096,What did Jeff say about Enron's WPTF membership and what did Steffes want to do about California legal support?,EN003;EN015,2,EN015|EN003|EN024|EN026,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1345.51
+Q097,What was the CMTA Legislative Weekly saying about the economic summit and what did the California Strategy email say about trade associations?,EN011;EN024,2,EN011|EN024|EN034|EN043,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1344.25
+Q098,What did Colleen Silva say about the Neiman Marcus catalog and what did Scott Laughlin ask about?,EN030;EN017,2,EN030|EN017|EN013|EN019,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1338.83
+Q099,What did Mike Etringer say about the dual auction idea and what was Steffes asking about the Colorado golf trip?,EN039;EN037,2,EN039|EN037|EN015|EN034,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1350.39
+Q100,What did the DWR payment email say about February 2001 and what did the EBS call email say about the Monday schedule?,EN050;EN048,2,EN050|EN042|EN048|EN031,hybrid,enron,0.5,1.0,1.0,1.0,,1.0,0.5,1,1372.51
